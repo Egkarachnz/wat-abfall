@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-27T12:25:15.860Z",
+  "fetchedAt": "2026-11-30T13:45:05.550Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -16,6 +16,22 @@
   },
   "stale": [],
   "news": [
+    {
+      "id": "augsburg:news-19000",
+      "source": "augsburg",
+      "title": "Grünes Licht für nächste Bauphase des Staatstheaters",
+      "summary": "Der Stadtrat hat in seiner Sitzung am Donnerstag, 26. November, den optimierten Planungen für das neue Betriebsgebäude und das Kleine Haus zugestimmt. Diese hatte das Architekturbüro HENN nach der Übernahme des Projekts im vergangenen Jahr entwickelt.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/gruenes-licht-fuer-naechste-bauphase-des-staatstheaters",
+      "published": "2026-11-30T12:47:47.000Z"
+    },
+    {
+      "id": "augsburg:news-18987",
+      "source": "augsburg",
+      "title": "Sozialverwaltung am 30.11. nur eingeschränkt erreichbar",
+      "summary": "Die Ämter der Sozial- und Sportverwaltung sind am heutigen Montag, 30. November, von 8 bis 14 Uhr nur eingeschränkt erreichbar. Das gilt nicht für die Zentrale Fallaufnahme bei Kindswohlgefährdungen.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/sozialverwaltung-am-3011-nur-eingeschraenkt-erreichbar",
+      "published": "2026-11-30T06:37:47.000Z"
+    },
     {
       "id": "augsburg:news-18997",
       "source": "augsburg",
@@ -65,14 +81,6 @@
       "published": "2026-11-26T06:48:15.000Z"
     },
     {
-      "id": "augsburg:news-18987",
-      "source": "augsburg",
-      "title": "Sozialverwaltung am 30.11. nur eingeschränkt erreichbar",
-      "summary": "Wegen einer zentralen Personalversammlung sind die Dienststellen, die zum Referat für Soziales und Sport gehören, am Montag, 30. November, von 8 bis 14 Uhr nur eingeschränkt erreichbar. Das gilt nicht für die Zentrale Fallaufnahme bei Kindswohlgefährdungen.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/sozialverwaltung-am-3011-nur-eingeschraenkt-erreichbar",
-      "published": "2026-11-26T06:40:29.000Z"
-    },
-    {
       "id": "augsburg:news-18986",
       "source": "augsburg",
       "title": "Bürgerinformation am Freitag zu",
@@ -92,7 +100,7 @@
       "id": "koenigsbrunn:nachrichten/artikel/koenigsbrunner-niklausmarkt-3-bis-6-dezember-2026",
       "source": "koenigsbrunn",
       "title": "Königsbrunner Niklausmarkt: 3. bis 6. Dezember 2026",
-      "summary": "Wieder vier Tage lang zauberhafte Adventsstimmung Wenn der Duft von frischer Tanne, Glühwein, Lebkuchen, Bratwürstchen und anderen Leckereien in der Luft liegt, dann ist es wieder Zeit für unseren Königsbrunner Niklausmarkt – dieses Jahr von Donnerstag, 3. Dezember, bis Sonntag, 6. Dezember 2026.",
+      "summary": "Zauberhafte Adventsstimmung | Gemeinsames Singen am 4. Dezember für alle Niklausmarkt-Besucher! Wenn der Duft von frischer Tanne, Glühwein, Lebkuchen, Bratwürstchen und anderen Leckereien in der Luft liegt, dann ist es wieder Zeit für unseren Königsbrunner Niklausmarkt – dieses Jahr von Donnerstag,…",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/koenigsbrunner-niklausmarkt-3-bis-6-dezember-2026",
       "published": "2026-11-24T10:07:00.000Z"
     },
@@ -175,14 +183,6 @@
       "summary": "Ende November beginnt die städtische Forstverwaltung im Haunstetter Wald mit der Pflanzung von rund 10.000 jungen Kiefern und verschiedenen Laubbaumarten. Gepflanzt wird gezielt im südlichen Teil des Stadtwaldes, der vom schweren Hagelschlag im August 2023 am stärksten getroffen wurde.",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/viele-neue-kiefern-fuer-den-stadtwald",
       "published": "2026-11-20T07:33:07.000Z"
-    },
-    {
-      "id": "augsburg:news-18936",
-      "source": "augsburg",
-      "title": "Anmeldung zum Gaudiwurm am 8. Februar",
-      "summary": "Im kommenden Jahr zieht der Gaudiwurm am Rosenmontag, 8. Februar, ab 11:33 Uhr wieder durch die Innenstadt. Faschingsgesellschaften, Kindergärten, Grundschulklassen, Vereine und soziale Einrichtungen können sich jetzt für das bunte Spektakel anmelden.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/anmeldung-zum-gaudiwurm-am-8-februar",
-      "published": "2026-11-19T15:50:40.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/wohnsitzanmeldung-jetzt-bequem-online",
