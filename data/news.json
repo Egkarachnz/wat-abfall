@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T13:45:05.550Z",
+  "fetchedAt": "2026-12-02T06:57:06.464Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -17,20 +17,20 @@
   "stale": [],
   "news": [
     {
+      "id": "augsburg:news-19005",
+      "source": "augsburg",
+      "title": "Welterbe-Objekt Kastenturm kann besichtigt werden",
+      "summary": "In wenigen Tagen ist der Kastenturm für die Öffentlichkeit zugänglich. Der historische Wasserturm gehört zum Wasserwerk am Roten Tor und gehört damit zum Augsburger Welterbe. Der wurde zuletzt umfassend saniert. Die erste öffentliche Führung ist am 13. Dezember.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/welterbe-objekt-kastenturm-kann-besichtigt-werden",
+      "published": "2026-12-01T09:42:20.000Z"
+    },
+    {
       "id": "augsburg:news-19000",
       "source": "augsburg",
       "title": "Grünes Licht für nächste Bauphase des Staatstheaters",
       "summary": "Der Stadtrat hat in seiner Sitzung am Donnerstag, 26. November, den optimierten Planungen für das neue Betriebsgebäude und das Kleine Haus zugestimmt. Diese hatte das Architekturbüro HENN nach der Übernahme des Projekts im vergangenen Jahr entwickelt.",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/gruenes-licht-fuer-naechste-bauphase-des-staatstheaters",
       "published": "2026-11-30T12:47:47.000Z"
-    },
-    {
-      "id": "augsburg:news-18987",
-      "source": "augsburg",
-      "title": "Sozialverwaltung am 30.11. nur eingeschränkt erreichbar",
-      "summary": "Die Ämter der Sozial- und Sportverwaltung sind am heutigen Montag, 30. November, von 8 bis 14 Uhr nur eingeschränkt erreichbar. Das gilt nicht für die Zentrale Fallaufnahme bei Kindswohlgefährdungen.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/sozialverwaltung-am-3011-nur-eingeschraenkt-erreichbar",
-      "published": "2026-11-30T06:37:47.000Z"
     },
     {
       "id": "augsburg:news-18997",
