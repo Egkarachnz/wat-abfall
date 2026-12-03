@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T06:57:06.464Z",
+  "fetchedAt": "2026-12-03T11:39:10.169Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -17,6 +17,54 @@
   "stale": [],
   "news": [
     {
+      "id": "augsburg:news-19009",
+      "source": "augsburg",
+      "title": "Shopping Night: So kommen Sie in die Stadt",
+      "summary": "Am Freitag, 4. Dezember, haben die Geschäfte in der Innenstadt länger geöffnet. Es ist wieder Shopping Night. Es wird großer Andrang erwartet. Ob mit Auto, Tram oder Fahrrad: So kommen alle gut in die Stadt. Bei der Shopping Night kann es schnell voll werden.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/shopping-night-so-kommen-sie-in-die-stadt",
+      "published": "2026-12-03T10:40:43.000Z"
+    },
+    {
+      "id": "augsburg:news-18306",
+      "source": "augsburg",
+      "title": "Nicht abgeholte Fundsachen werden online versteigert",
+      "summary": "Rund 100 Fahrräder sowie zahlreiche weitere Fundsachen, die im städtischen Fundbüro nicht abgeholt wurden, kommen ab 3. Dezember, 18 Uhr, unter den Hammer. Dafür wird ein Online-Portal genutzt. Bereits vorab ist das Angebot dort einsehbar.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/nicht-abgeholte-fundsachen-werden-online-versteigert",
+      "published": "2026-12-03T08:16:18.000Z"
+    },
+    {
+      "id": "koenigsbrunn:nachrichten/artikel/koenigsbrunner-niklausmarkt-3-bis-6-dezember-2026",
+      "source": "koenigsbrunn",
+      "title": "Königsbrunner Niklausmarkt: 3. bis 6. Dezember 2026",
+      "summary": "Zauberhafte Adventsstimmung | Gemeinsames Singen am 4. Dezember für alle Niklausmarkt-Besucher! Wenn der Duft von frischer Tanne, Glühwein, Lebkuchen, Bratwürstchen und anderen Leckereien in der Luft liegt, dann ist es wieder Zeit für unseren Königsbrunner Niklausmarkt – dieses Jahr von Donnerstag,…",
+      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/koenigsbrunner-niklausmarkt-3-bis-6-dezember-2026",
+      "published": "2026-12-02T16:03:00.000Z"
+    },
+    {
+      "id": "augsburg:news-19006",
+      "source": "augsburg",
+      "title": "Bunt, schrill, laut: Fasching am Rathausplatz vom 6. bis 9. Februar",
+      "summary": "Verkleidete Kinder, bunte Buden und Musik – so sieht der Rathausplatz Anfang Februar nun doch aus. Dank großem Engagements kann das Faschingstreiben stattfinden. Trotz angespannter Haushaltslage.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/bunt-schrill-laut-fasching-am-rathausplatz-vom-6-bis-9-februar",
+      "published": "2026-12-02T14:02:06.000Z"
+    },
+    {
+      "id": "augsburg:news-19007",
+      "source": "augsburg",
+      "title": "Theater: Grundstein für Betriebsgebäude ist gelegt",
+      "summary": "Vergangene Woche gab der Stadtrat grünes Licht für die nächste Bauphase des Staatstheaters; am heutigen Mittwoch wurde der Grundstein für das neue Betriebsgebäude gelegt.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/grundstein-fuer-staatstheater-betriebsgebaeude-ist-gelegt",
+      "published": "2026-12-02T13:24:12.000Z"
+    },
+    {
+      "id": "koenigsbrunn:leben-erleben/kinder-jugendliche/kinderbetreuung/anmeldung-fuer-einen-kinderbetreuungsplatz",
+      "source": "koenigsbrunn",
+      "title": "Kinderbetreuungsplatz für 2027/2028: Zentrales Online-Anmeldeverfahren",
+      "summary": "Bedarfsmeldung möglich vom 1. Januar (ab ca. 12:00 Uhr) bis zum 21. Februar 2027 (23:59 Uhr)",
+      "url": "https://www.koenigsbrunn.de/leben-erleben/kinder-jugendliche/kinderbetreuung/anmeldung-fuer-einen-kinderbetreuungsplatz",
+      "published": "2026-12-02T07:03:32.000Z"
+    },
+    {
       "id": "augsburg:news-19005",
       "source": "augsburg",
       "title": "Welterbe-Objekt Kastenturm kann besichtigt werden",
@@ -31,6 +79,14 @@
       "summary": "Der Stadtrat hat in seiner Sitzung am Donnerstag, 26. November, den optimierten Planungen für das neue Betriebsgebäude und das Kleine Haus zugestimmt. Diese hatte das Architekturbüro HENN nach der Übernahme des Projekts im vergangenen Jahr entwickelt.",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/gruenes-licht-fuer-naechste-bauphase-des-staatstheaters",
       "published": "2026-11-30T12:47:47.000Z"
+    },
+    {
+      "id": "koenigsbrunn:nachrichten/artikel/weihnachtsgruss",
+      "source": "koenigsbrunn",
+      "title": "Weihnachtsgruß der Stadtverwaltung",
+      "summary": "Wir wünschen allen Königsbrunnerinnen und Königsbrunnern sowie allen Gästen und Freunden unserer Stadt frohe Weihnachten und gesegnete Tage! Herzlichst, Ihre Stadtverwaltung Königsbrunn",
+      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/weihnachtsgruss",
+      "published": "2026-11-30T09:01:00.000Z"
     },
     {
       "id": "augsburg:news-18997",
@@ -73,14 +129,6 @@
       "published": "2026-11-27T08:11:43.000Z"
     },
     {
-      "id": "augsburg:news-18306",
-      "source": "augsburg",
-      "title": "Nicht abgeholte Fundsachen werden online versteigert",
-      "summary": "Rund 100 Fahrräder sowie zahlreiche weitere Fundsachen, die im städtischen Fundbüro nicht abgeholt wurden, kommen ab 3. Dezember unter den Hammer. Dafür wird ein Online-Portal genutzt. Bereits jetzt ist das Angebot dort einsehbar.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/nicht-abgeholte-fundsachen-werden-online-versteigert",
-      "published": "2026-11-26T06:48:15.000Z"
-    },
-    {
       "id": "augsburg:news-18986",
       "source": "augsburg",
       "title": "Bürgerinformation am Freitag zu",
@@ -95,14 +143,6 @@
       "summary": "Am Mittwoch, 25. November, ist Internationaler Tag zur Beseitigung von Gewalt gegen Frauen. Das Augsburger Aktionsbündnis lädt an die orange Bank am Königsplatz ein, um das Thema sichtbar zu machen.",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/aktionen-zum-tag-gegen-gewalt-an-frauen",
       "published": "2026-11-25T07:19:50.000Z"
-    },
-    {
-      "id": "koenigsbrunn:nachrichten/artikel/koenigsbrunner-niklausmarkt-3-bis-6-dezember-2026",
-      "source": "koenigsbrunn",
-      "title": "Königsbrunner Niklausmarkt: 3. bis 6. Dezember 2026",
-      "summary": "Zauberhafte Adventsstimmung | Gemeinsames Singen am 4. Dezember für alle Niklausmarkt-Besucher! Wenn der Duft von frischer Tanne, Glühwein, Lebkuchen, Bratwürstchen und anderen Leckereien in der Luft liegt, dann ist es wieder Zeit für unseren Königsbrunner Niklausmarkt – dieses Jahr von Donnerstag,…",
-      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/koenigsbrunner-niklausmarkt-3-bis-6-dezember-2026",
-      "published": "2026-11-24T10:07:00.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/dreikoenigskonzert-2027-drei-facetten-eine-leidenschaft",
@@ -137,14 +177,6 @@
       "published": "2026-11-23T14:01:00.000Z"
     },
     {
-      "id": "koenigsbrunn:leben-erleben/kinder-jugendliche/kinderbetreuung/anmeldung-fuer-einen-kinderbetreuungsplatz",
-      "source": "koenigsbrunn",
-      "title": "Kinderbetreuungsplatz für 2027/2028: Zentrales Online-Anmeldeverfahren",
-      "summary": "Bedarfsmeldung möglich vom 1. Januar (ab ca. 12:00 Uhr) bis zum 21. Februar 2027 (23:59 Uhr)",
-      "url": "https://www.koenigsbrunn.de/leben-erleben/kinder-jugendliche/kinderbetreuung/anmeldung-fuer-einen-kinderbetreuungsplatz",
-      "published": "2026-11-23T10:12:00.000Z"
-    },
-    {
       "id": "koenigsbrunn:nachrichten/artikel/sportlerehrung-fuer-das-jahr-2026-anmeldefrist",
       "source": "koenigsbrunn",
       "title": "Sportlerehrung für das Jahr 2026: Anmeldefrist bis spätestens 12. Februar 2027",
@@ -159,30 +191,6 @@
       "summary": "Dann auch wieder am Wochenende geöffnet! Für alle Schwimmfreunde: Im Gymnasium-Hallenbad (Alter Postweg 3, 86343 Königsbrunn) darf auch die Königsbrunner Öffentlichkeit schwimmen. Am 1. Mai 2024 hat im Hallenbad in die Sommersaison begonnen.",
       "url": "https://www.koenigsbrunn.de/leben-erleben/sport/oeffentliches-schwimmen-im-gymnasium-koenigsbrunn",
       "published": "2026-11-23T04:47:00.000Z"
-    },
-    {
-      "id": "augsburg:news-18973",
-      "source": "augsburg",
-      "title": "Sanierung: Bauernmarkt wieder in Betrieb",
-      "summary": "Ab dem heutigen Freitag, 20. November, verkaufen Markthändlerinnen und Markthändler ihre Waren wieder auf der neuen Fläche des Bauernmarkts auf dem Augsburger Stadtmarkt. Mit dem ersten Markttag beginnt eine Testphase.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/neuer-bauernmarkt-wieder-in-betrieb",
-      "published": "2026-11-20T09:58:19.000Z"
-    },
-    {
-      "id": "augsburg:news-18975",
-      "source": "augsburg",
-      "title": "Deponie-Erweiterung: Antworten auf viele Fragen",
-      "summary": "Die Deponie Augsburg-Nord soll erweitert werden. Das beschäftigt vor allem die Bürgerinnen und Bürger in den umliegenden Wohngebieten. Bei der Öffentlichkeitsbeteiligung wurden viele Fragen gestellt und Bedenken geäußert. Die Antworten gibt es jetzt auf augsburg.de.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/deponie-erweiterung-antworten-auf-viele-fragen",
-      "published": "2026-11-20T08:41:15.000Z"
-    },
-    {
-      "id": "augsburg:news-18974",
-      "source": "augsburg",
-      "title": "Viele neue Kiefern für den Stadtwald",
-      "summary": "Ende November beginnt die städtische Forstverwaltung im Haunstetter Wald mit der Pflanzung von rund 10.000 jungen Kiefern und verschiedenen Laubbaumarten. Gepflanzt wird gezielt im südlichen Teil des Stadtwaldes, der vom schweren Hagelschlag im August 2023 am stärksten getroffen wurde.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/viele-neue-kiefern-fuer-den-stadtwald",
-      "published": "2026-11-20T07:33:07.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/wohnsitzanmeldung-jetzt-bequem-online",
@@ -247,14 +255,6 @@
       "summary": "Vernissage am 12. November 2026. Ausstellungszeitraum: 13. November bis 15. Dezember 2026. Die diesjährige Ausstellung widmet sich dem Thema “Heimat” und blickt auf Königsbrunn als neue und sich immer wandelnde Heimat. Was macht Heimat aus?",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/koenigsbrunner-archivherbst-ausstellung-alte-heimat-neue-heimat-koenigsbrunn",
       "published": "2026-10-20T13:55:00.000Z"
-    },
-    {
-      "id": "koenigsbrunn:nachrichten/artikel/besser-heizen-mit-dem-ofenfuehrerschein-kostenloser-online-kurs",
-      "source": "koenigsbrunn",
-      "title": "Besser heizen mit dem \"Ofenführerschein“: kostenloser Online-Kurs",
-      "summary": "Nur noch wenige Gutscheine: am besten gleich registrieren! Nach dem großen Erfolg des \"Ofenführerscheins“ in der vergangenen Heizperiode bietet die städtische Abteilung für Energieeffizienz und Klimaschutz auch in diesem Jahr wieder allen Königsbrunner Ofenbesitzerinnen und -besitzern die…",
-      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/besser-heizen-mit-dem-ofenfuehrerschein-kostenloser-online-kurs",
-      "published": "2026-10-19T17:02:00.000Z"
     }
   ],
   "events": [
