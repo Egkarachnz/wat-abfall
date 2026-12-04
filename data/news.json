@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T11:39:10.169Z",
+  "fetchedAt": "2026-12-04T08:44:45.579Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -16,6 +16,14 @@
   },
   "stale": [],
   "news": [
+    {
+      "id": "augsburg:news-19016",
+      "source": "augsburg",
+      "title": "Wärme, Wald und Weihnachtsmarkt: Die neue Augsburg direkt ist da",
+      "summary": "Die Winter-Ausgabe von Augsburg direkt steckt voller wärmender Geschichten. Nicht nur, weil der kommunale Wärmeplan ein zentrales Thema ist. Hätten Sie gewusst, dass in Augsburger Wäldern wieder Luchse geboren werden? Oder dass das Eis im Curt-Frenzel-Stadion gehobelt wird?",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/waerme-wald-und-weihnachtsmarkt-die-neue-augsburg-direkt-ist-da",
+      "published": "2026-12-04T08:40:08.000Z"
+    },
     {
       "id": "augsburg:news-19009",
       "source": "augsburg",
@@ -161,14 +169,6 @@
       "published": "2026-11-24T09:29:43.000Z"
     },
     {
-      "id": "augsburg:news-18948",
-      "source": "augsburg",
-      "title": "Der Christkindlesmarkt ist eröffnet",
-      "summary": "Am Montagabend gingen auf dem Rathausplatz die Lichter an: Der Christkindlesmarkt 2026 ist eröffnet! Alle Informationen und eine Bildergalerie vom Eröffnungsabend auf augsburg.de/christkindlesmarkt Oberbürgermeister Dr.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/christkindlesmarkt-beginnt-am-23-november",
-      "published": "2026-11-24T06:33:56.000Z"
-    },
-    {
       "id": "koenigsbrunn:nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
       "source": "koenigsbrunn",
       "title": "Wasserzählerstand: ablesen und melden bis 18. Dezember 2026: per Rückmelde-Karte oder Online-Formular",
@@ -290,17 +290,6 @@
       "summary": "In der Stadtbücherei wird weihnachtlich gebastelt!",
       "category": "Freizeit",
       "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/adventsbasteln-fuer-alle"
-    },
-    {
-      "id": "koenigsbrunn:veranstaltungen/veranstaltung/koenigsbrunner-niklausmarkt-2026-erster-von-vier-tagen",
-      "source": "koenigsbrunn",
-      "title": "Königsbrunner Niklausmarkt 2026: Erster von vier Tagen",
-      "start": "2026-12-03T17:00",
-      "end": "2026-12-03T21:00",
-      "place": "Zwischen Pharmpur EISARENA (Königsallee 1, 86343 Königsbrunn) und Infopavillon 955 (Alter Postweg 1, 86343 Königsbrunn)",
-      "summary": "Zauberhafte Adventsstimmung in unserer schönen Stadt!",
-      "category": "Kinder",
-      "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/koenigsbrunner-niklausmarkt-2026-erster-von-vier-tagen"
     },
     {
       "id": "koenigsbrunn:veranstaltungen/veranstaltung/koenigsbrunner-niklausmarkt-2026-zweiter-von-vier-tagen",

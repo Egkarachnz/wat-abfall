@@ -1,7 +1,8 @@
 {
-  "fetchedAt": "2026-10-14T21:04:24.487Z",
+  "fetchedAt": "2026-12-04T08:44:38.589Z",
   "years": [
-    2026
+    2026,
+    2027
   ],
   "days": {
     "2026-01-07": [
@@ -383,6 +384,389 @@
       "altpapier-container"
     ],
     "2026-12-29": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-01-05": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-01-07": [
+      "altpapier-container"
+    ],
+    "2027-01-12": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-01-15": [
+      "altpapier-tonne"
+    ],
+    "2027-01-19": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-01-20": [
+      "altpapier-container"
+    ],
+    "2027-01-26": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-02-02": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-02-03": [
+      "altpapier-container"
+    ],
+    "2027-02-09": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-02-12": [
+      "altpapier-tonne"
+    ],
+    "2027-02-16": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-02-17": [
+      "altpapier-container"
+    ],
+    "2027-02-23": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-03-02": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-03-03": [
+      "altpapier-container"
+    ],
+    "2027-03-09": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-03-12": [
+      "altpapier-tonne"
+    ],
+    "2027-03-16": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-03-17": [
+      "altpapier-container"
+    ],
+    "2027-03-22": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-03-31": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-04-01": [
+      "altpapier-container"
+    ],
+    "2027-04-06": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-04-09": [
+      "altpapier-tonne"
+    ],
+    "2027-04-13": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-04-14": [
+      "altpapier-container"
+    ],
+    "2027-04-20": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-04-27": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-04-28": [
+      "altpapier-container"
+    ],
+    "2027-05-04": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-05-08": [
+      "altpapier-tonne"
+    ],
+    "2027-05-11": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-05-12": [
+      "altpapier-container"
+    ],
+    "2027-05-19": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-05-25": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-05-26": [
+      "altpapier-container"
+    ],
+    "2027-06-01": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-06-04": [
+      "altpapier-tonne"
+    ],
+    "2027-06-08": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-06-09": [
+      "altpapier-container"
+    ],
+    "2027-06-12": [
+      "problemabfall"
+    ],
+    "2027-06-15": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-06-22": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-06-23": [
+      "altpapier-container"
+    ],
+    "2027-06-29": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-07-02": [
+      "altpapier-tonne"
+    ],
+    "2027-07-06": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-07-07": [
+      "altpapier-container"
+    ],
+    "2027-07-13": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-07-20": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-07-21": [
+      "altpapier-container"
+    ],
+    "2027-07-27": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-07-30": [
+      "altpapier-tonne"
+    ],
+    "2027-08-03": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-08-04": [
+      "altpapier-container"
+    ],
+    "2027-08-10": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-08-17": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-08-18": [
+      "altpapier-container"
+    ],
+    "2027-08-24": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-08-27": [
+      "altpapier-tonne"
+    ],
+    "2027-08-31": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-09-01": [
+      "altpapier-container"
+    ],
+    "2027-09-07": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-09-14": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-09-15": [
+      "altpapier-container"
+    ],
+    "2027-09-21": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-09-24": [
+      "altpapier-tonne"
+    ],
+    "2027-09-28": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-09-29": [
+      "altpapier-container"
+    ],
+    "2027-10-05": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-10-12": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-10-13": [
+      "altpapier-container"
+    ],
+    "2027-10-19": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-10-22": [
+      "altpapier-tonne"
+    ],
+    "2027-10-26": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-10-27": [
+      "altpapier-container"
+    ],
+    "2027-11-03": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-11-06": [
+      "problemabfall"
+    ],
+    "2027-11-09": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-11-10": [
+      "altpapier-container"
+    ],
+    "2027-11-16": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-11-19": [
+      "altpapier-tonne"
+    ],
+    "2027-11-23": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-11-24": [
+      "altpapier-container"
+    ],
+    "2027-11-30": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-12-07": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-12-08": [
+      "altpapier-container"
+    ],
+    "2027-12-14": [
+      "restmuell-tonne",
+      "restmuell-container",
+      "restmuell-container-2w"
+    ],
+    "2027-12-17": [
+      "altpapier-tonne"
+    ],
+    "2027-12-21": [
+      "restmuell-container",
+      "biotonne",
+      "wertstoff"
+    ],
+    "2027-12-22": [
+      "altpapier-container"
+    ],
+    "2027-12-28": [
       "restmuell-tonne",
       "restmuell-container",
       "restmuell-container-2w"

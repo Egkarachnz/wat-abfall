@@ -1490,4 +1490,1486 @@ DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:20270105@abfall-koenigsbrunn
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107@abfall-koenigsbrunn
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270112@abfall-koenigsbrunn
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270119@abfall-koenigsbrunn
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270120@abfall-koenigsbrunn
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270126@abfall-koenigsbrunn
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202@abfall-koenigsbrunn
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270203@abfall-koenigsbrunn
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270209@abfall-koenigsbrunn
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270216@abfall-koenigsbrunn
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217@abfall-koenigsbrunn
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270223@abfall-koenigsbrunn
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270302@abfall-koenigsbrunn
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303@abfall-koenigsbrunn
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270309@abfall-koenigsbrunn
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270316@abfall-koenigsbrunn
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270317@abfall-koenigsbrunn
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322@abfall-koenigsbrunn
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270331@abfall-koenigsbrunn
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270401@abfall-koenigsbrunn
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270406@abfall-koenigsbrunn
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270413@abfall-koenigsbrunn
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270414@abfall-koenigsbrunn
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270420@abfall-koenigsbrunn
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270427@abfall-koenigsbrunn
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270428@abfall-koenigsbrunn
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270504@abfall-koenigsbrunn
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270511@abfall-koenigsbrunn
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270512@abfall-koenigsbrunn
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270519@abfall-koenigsbrunn
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270525@abfall-koenigsbrunn
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270526@abfall-koenigsbrunn
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601@abfall-koenigsbrunn
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270608@abfall-koenigsbrunn
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270609@abfall-koenigsbrunn
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270615@abfall-koenigsbrunn
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270622@abfall-koenigsbrunn
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270623@abfall-koenigsbrunn
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270629@abfall-koenigsbrunn
+DTSTAMP:20270629T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270706@abfall-koenigsbrunn
+DTSTAMP:20270706T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270707@abfall-koenigsbrunn
+DTSTAMP:20270707T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270713@abfall-koenigsbrunn
+DTSTAMP:20270713T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270720@abfall-koenigsbrunn
+DTSTAMP:20270720T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270721@abfall-koenigsbrunn
+DTSTAMP:20270721T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270727@abfall-koenigsbrunn
+DTSTAMP:20270727T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270803@abfall-koenigsbrunn
+DTSTAMP:20270803T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270804@abfall-koenigsbrunn
+DTSTAMP:20270804T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270810@abfall-koenigsbrunn
+DTSTAMP:20270810T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270817@abfall-koenigsbrunn
+DTSTAMP:20270817T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270818@abfall-koenigsbrunn
+DTSTAMP:20270818T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270824@abfall-koenigsbrunn
+DTSTAMP:20270824T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831@abfall-koenigsbrunn
+DTSTAMP:20270831T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270901@abfall-koenigsbrunn
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270907@abfall-koenigsbrunn
+DTSTAMP:20270907T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270914@abfall-koenigsbrunn
+DTSTAMP:20270914T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270915@abfall-koenigsbrunn
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270921@abfall-koenigsbrunn
+DTSTAMP:20270921T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270928@abfall-koenigsbrunn
+DTSTAMP:20270928T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270929@abfall-koenigsbrunn
+DTSTAMP:20270929T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271005@abfall-koenigsbrunn
+DTSTAMP:20271005T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271012@abfall-koenigsbrunn
+DTSTAMP:20271012T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271013@abfall-koenigsbrunn
+DTSTAMP:20271013T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271019@abfall-koenigsbrunn
+DTSTAMP:20271019T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271026@abfall-koenigsbrunn
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271027@abfall-koenigsbrunn
+DTSTAMP:20271027T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271103@abfall-koenigsbrunn
+DTSTAMP:20271103T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271109@abfall-koenigsbrunn
+DTSTAMP:20271109T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110@abfall-koenigsbrunn
+DTSTAMP:20271110T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271116@abfall-koenigsbrunn
+DTSTAMP:20271116T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271123@abfall-koenigsbrunn
+DTSTAMP:20271123T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124@abfall-koenigsbrunn
+DTSTAMP:20271124T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271130@abfall-koenigsbrunn
+DTSTAMP:20271130T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271207@abfall-koenigsbrunn
+DTSTAMP:20271207T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271208@abfall-koenigsbrunn
+DTSTAMP:20271208T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271214@abfall-koenigsbrunn
+DTSTAMP:20271214T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271221@abfall-koenigsbrunn
+DTSTAMP:20271221T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป + 🍂 
+ ขยะอินทรีย์ / เศษอาหาร + ♻️ ร
+ ีไซเคิล พลาสติก-โลหะ
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n• ข
+ ยะอินทรีย์ / เศษอาหาร (Biotonne)\n•
+  รีไซเคิล พลาสติก-โลหะ (Wertstoffto
+ nne / Gelber Container)\n\nนำถังออกวางก่อน 
+ 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271222@abfall-koenigsbrunn
+DTSTAMP:20271222T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:เก็บขยะ: 📄 กระดาษ
+DESCRIPTION:• กระดาษ (Altpapiercontainer)\n\nนำถัง
+ ออกวางก่อน 06:30 น. ของวันเก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271228@abfall-koenigsbrunn
+DTSTAMP:20271228T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:เก็บขยะ: 🗑️ ขยะทั่วไป
+DESCRIPTION:• ขยะทั่วไป (Restmüllcontainer)\n\nนำ
+ ถังออกวางก่อน 06:30 น. ของวันเ
+ ก็บ
+LOCATION:Heinkelstraße 1\, 86343 Königsbrunn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้เก็บขยะ – อย่า
+ ลืมนำถังออก
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
