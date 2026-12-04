@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T08:44:45.579Z",
+  "fetchedAt": "2026-12-04T18:00:33.978Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -16,6 +16,14 @@
   },
   "stale": [],
   "news": [
+    {
+      "id": "augsburg:news-19017",
+      "source": "augsburg",
+      "title": "Ehrung für langjähriges Engagement",
+      "summary": "Wer sich seit Jahrzehnten ehrenamtlich beim Roten Kreuz oder beim THW einbringt, hat sich eine besondere Ehrung verdient. Am Mittwoch, 2. Dezember, überreichte OB Dr. Florian Freund offizielle Würdigungen an langjährig engagierte Mitglieder der Rettungsdienste.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/ehrung-fuer-langjaehriges-engagement",
+      "published": "2026-12-04T08:49:46.000Z"
+    },
     {
       "id": "augsburg:news-19016",
       "source": "augsburg",
@@ -159,14 +167,6 @@
       "summary": "Vorverkauf seit Montag, 16. November 2026 Im Kulturbüro Königsbrunn hat am Montag, 16. November 2026, der Kartenvorverkauf für das Dreikönigskonzert 2026 begonnen. Am Mittwoch, 6. Januar 2027 präsentiert das Kulturbüro Königsbrunn ein außergewöhnliches Konzerthighlight.",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/dreikoenigskonzert-2027-drei-facetten-eine-leidenschaft",
       "published": "2026-11-24T10:01:29.000Z"
-    },
-    {
-      "id": "augsburg:news-18982",
-      "source": "augsburg",
-      "title": "Bürgersprechstunde mit OB Dr. Florian Freund",
-      "summary": "Am Freitag, 27. November, haben Bürgerinnen und Bürger von 12:30 bis 14:30 Uhr Gelegenheit, mit Oberbürgermeister Dr. Florian Freund persönlich zu sprechen. Eine vorherige Anmeldung ist erforderlich. Zur Bürgersprechstunde sind alle Interessierten herzlich eingeladen.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/buergersprechstunde-mit-ob-dr-florian-freund",
-      "published": "2026-11-24T09:29:43.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
