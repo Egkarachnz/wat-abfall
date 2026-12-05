@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T18:00:33.978Z",
+  "fetchedAt": "2026-12-05T12:00:01.017Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -201,14 +201,6 @@
       "published": "2026-11-17T09:11:00.000Z"
     },
     {
-      "id": "koenigsbrunn:nachrichten/artikel/bayer-bereitschaftspolizei-informiert-einsatzkraefte-trainieren-in-koenigsbrunn",
-      "source": "koenigsbrunn",
-      "title": "Bayer. Bereitschaftspolizei informiert: Einsatzkräfte trainieren in Königsbrunn im Zeitraum 16. November bis 04. Dezember 2026",
-      "summary": "Jeweils tagsüber, trainieren Einsatzhundertschaften der Bayerischen Bereitschaftspolizei im Stadtbereich verschiedene Einsatzszenarien, die sich im täglichen Einsatzgeschehen ergeben könnten.",
-      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/bayer-bereitschaftspolizei-informiert-einsatzkraefte-trainieren-in-koenigsbrunn",
-      "published": "2026-11-12T08:20:25.000Z"
-    },
-    {
       "id": "koenigsbrunn:nachrichten/artikel/schulbus-linien-fahrplaene-fuer-das-schuljahr-2026-2027",
       "source": "koenigsbrunn",
       "title": "Schulbus-Linien: Fahrpläne für das Schuljahr 2026 / 2027 und Infos zu den Busfahrkarten: Verkauf und Mitführungs-Pflicht ab dem 9. November 2026",
@@ -255,6 +247,14 @@
       "summary": "Vernissage am 12. November 2026. Ausstellungszeitraum: 13. November bis 15. Dezember 2026. Die diesjährige Ausstellung widmet sich dem Thema “Heimat” und blickt auf Königsbrunn als neue und sich immer wandelnde Heimat. Was macht Heimat aus?",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/koenigsbrunner-archivherbst-ausstellung-alte-heimat-neue-heimat-koenigsbrunn",
       "published": "2026-10-20T13:55:00.000Z"
+    },
+    {
+      "id": "koenigsbrunn:nachrichten/artikel/besser-heizen-mit-dem-ofenfuehrerschein-kostenloser-online-kurs",
+      "source": "koenigsbrunn",
+      "title": "Besser heizen mit dem \"Ofenführerschein“: kostenloser Online-Kurs",
+      "summary": "Nur noch wenige Gutscheine: am besten gleich registrieren! Nach dem großen Erfolg des \"Ofenführerscheins“ in der vergangenen Heizperiode bietet die städtische Abteilung für Energieeffizienz und Klimaschutz auch in diesem Jahr wieder allen Königsbrunner Ofenbesitzerinnen und -besitzern die…",
+      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/besser-heizen-mit-dem-ofenfuehrerschein-kostenloser-online-kurs",
+      "published": "2026-10-19T17:02:00.000Z"
     }
   ],
   "events": [
@@ -290,17 +290,6 @@
       "summary": "In der Stadtbücherei wird weihnachtlich gebastelt!",
       "category": "Freizeit",
       "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/adventsbasteln-fuer-alle"
-    },
-    {
-      "id": "koenigsbrunn:veranstaltungen/veranstaltung/koenigsbrunner-niklausmarkt-2026-zweiter-von-vier-tagen",
-      "source": "koenigsbrunn",
-      "title": "Königsbrunner Niklausmarkt 2026: Zweiter von vier Tagen",
-      "start": "2026-12-04T17:00",
-      "end": "2026-12-04T21:00",
-      "place": "Zwischen Pharmpur EISARENA (Königsallee 1, 86343 Königsbrunn) und Infopavillon 955 (Alter Postweg 1, 86343 Königsbrunn)",
-      "summary": "Zauberhafte Adventsstimmung in unserer schönen Stadt!",
-      "category": "Kinder",
-      "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/koenigsbrunner-niklausmarkt-2026-zweiter-von-vier-tagen"
     },
     {
       "id": "koenigsbrunn:veranstaltungen/veranstaltung/koenigsbrunner-niklausmarkt-2026-dritter-von-vier-tagen",
