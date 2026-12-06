@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T22:19:35.917Z",
+  "fetchedAt": "2026-12-06T22:23:17.853Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -290,17 +290,6 @@
       "summary": "In der Stadtbücherei wird weihnachtlich gebastelt!",
       "category": "Freizeit",
       "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/adventsbasteln-fuer-alle"
-    },
-    {
-      "id": "koenigsbrunn:veranstaltungen/veranstaltung/koenigsbrunner-niklausmarkt-2026-letzter-von-vier-tagen",
-      "source": "koenigsbrunn",
-      "title": "Königsbrunner Niklausmarkt 2026: Letzter von vier Tagen",
-      "start": "2026-12-06T14:00",
-      "end": "2026-12-06T19:00",
-      "place": "Zwischen Pharmpur EISARENA (Königsallee 1, 86343 Königsbrunn) und Infopavillon 955 (Alter Postweg 1, 86343 Königsbrunn)",
-      "summary": "Zauberhafte Adventsstimmung in unserer schönen Stadt!",
-      "category": "Kinder",
-      "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/koenigsbrunner-niklausmarkt-2026-letzter-von-vier-tagen"
     },
     {
       "id": "koenigsbrunn:veranstaltungen/veranstaltung/dreikoenigskonzert-2027",
