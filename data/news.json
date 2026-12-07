@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T22:23:17.853Z",
+  "fetchedAt": "2026-12-07T13:31:40.756Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -16,6 +16,14 @@
   },
   "stale": [],
   "news": [
+    {
+      "id": "augsburg:news-19008",
+      "source": "augsburg",
+      "title": "Geschenkideen in der Bürgerinfo: Ein Stück Augsburg zum Fest",
+      "summary": "Memory, Gutscheine, Trinkflaschen: In der Bürgerinfo am Rathausplatz gibt es viele Geschenkideen mit Augsburg-Bezug, die unterm Christbaum landen können.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/ein-stueck-augsburg-zum-fest",
+      "published": "2026-12-07T10:47:09.000Z"
+    },
     {
       "id": "augsburg:news-19017",
       "source": "augsburg",
@@ -129,6 +137,14 @@
       "published": "2026-11-27T09:39:03.000Z"
     },
     {
+      "id": "koenigsbrunn:nachrichten/artikel/abholung-der-weihnachtsbaeume-ab-11-januar-2027",
+      "source": "koenigsbrunn",
+      "title": "Abholung der Weihnachtsbäume ab 11. Januar 2027",
+      "summary": "Kostenloser Service des städtischen Betriebshofs Ab Montag, 11. Januar 2027, holen die Mitarbeitenden des städtischen Betriebshofs wieder die abgeschmückten Weihnachtsbäume ab. Bitte stellen Sie Ihren Weihnachtsbaum ab dem frühen Montagmorgen, 11.",
+      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/abholung-der-weihnachtsbaeume-ab-11-januar-2027",
+      "published": "2026-11-27T09:17:09.000Z"
+    },
+    {
       "id": "augsburg:news-18996",
       "source": "augsburg",
       "title": "Adventszeit im Botanischen Garten",
@@ -151,14 +167,6 @@
       "summary": "Am Freitag, 27. November, ist die Bürgerinformation am Rathausplatz geschlossen. Grund dafür ist ein krankheitsbedingter Personalausfall. Die Mitarbeiterinnen in der Bürgerinformation am Rathausplatz helfen beim Ausfüllen von Formularen, geben Auskünfte zu städtischen Ämtern und Dienststellen und…",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/buergerinformation-am-freitag-zu",
       "published": "2026-11-25T07:33:43.000Z"
-    },
-    {
-      "id": "augsburg:news-18969",
-      "source": "augsburg",
-      "title": "Am 25. November ist Tag gegen Gewalt an Frauen",
-      "summary": "Am Mittwoch, 25. November, ist Internationaler Tag zur Beseitigung von Gewalt gegen Frauen. Das Augsburger Aktionsbündnis lädt an die orange Bank am Königsplatz ein, um das Thema sichtbar zu machen.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/aktionen-zum-tag-gegen-gewalt-an-frauen",
-      "published": "2026-11-25T07:19:50.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/dreikoenigskonzert-2027-drei-facetten-eine-leidenschaft",
@@ -247,14 +255,6 @@
       "summary": "Vernissage am 12. November 2026. Ausstellungszeitraum: 13. November bis 15. Dezember 2026. Die diesjährige Ausstellung widmet sich dem Thema “Heimat” und blickt auf Königsbrunn als neue und sich immer wandelnde Heimat. Was macht Heimat aus?",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/koenigsbrunner-archivherbst-ausstellung-alte-heimat-neue-heimat-koenigsbrunn",
       "published": "2026-10-20T13:55:00.000Z"
-    },
-    {
-      "id": "koenigsbrunn:nachrichten/artikel/besser-heizen-mit-dem-ofenfuehrerschein-kostenloser-online-kurs",
-      "source": "koenigsbrunn",
-      "title": "Besser heizen mit dem \"Ofenführerschein“: kostenloser Online-Kurs",
-      "summary": "Nur noch wenige Gutscheine: am besten gleich registrieren! Nach dem großen Erfolg des \"Ofenführerscheins“ in der vergangenen Heizperiode bietet die städtische Abteilung für Energieeffizienz und Klimaschutz auch in diesem Jahr wieder allen Königsbrunner Ofenbesitzerinnen und -besitzern die…",
-      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/besser-heizen-mit-dem-ofenfuehrerschein-kostenloser-online-kurs",
-      "published": "2026-10-19T17:02:00.000Z"
     }
   ],
   "events": [
