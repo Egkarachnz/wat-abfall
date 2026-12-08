@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T13:31:40.756Z",
+  "fetchedAt": "2026-12-08T04:24:37.059Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -16,6 +16,14 @@
   },
   "stale": [],
   "news": [
+    {
+      "id": "augsburg:news-19022",
+      "source": "augsburg",
+      "title": "Europawochen 2027: Wer will mitgestalten?",
+      "summary": "Für die Europawochen 2027 werden Organisationen gesucht, die am Programm mitwirken wollen. Das können Vereine, Schulen, kulturelle oder zivilgesellschaftliche Institutionen sein. Wichtig ist ein thematischer Bezug zur Europäischen Union.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/europawochen-2027-wer-will-mitgestalten",
+      "published": "2026-12-07T15:19:37.000Z"
+    },
     {
       "id": "augsburg:news-19008",
       "source": "augsburg",
@@ -159,14 +167,6 @@
       "summary": "In der neuen Grünanlage „Zentrale Mitte“ im Innovationspark werden gerade 430 Bäume gepflanzt. Weitere 170 Bäume folgen im Frühjahr 2027. Durch die Bäume erhält die Anlage ihren künftigen Charakter.",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/600-neue-baeume-fuer-augsburg",
       "published": "2026-11-27T08:11:43.000Z"
-    },
-    {
-      "id": "augsburg:news-18986",
-      "source": "augsburg",
-      "title": "Bürgerinformation am Freitag zu",
-      "summary": "Am Freitag, 27. November, ist die Bürgerinformation am Rathausplatz geschlossen. Grund dafür ist ein krankheitsbedingter Personalausfall. Die Mitarbeiterinnen in der Bürgerinformation am Rathausplatz helfen beim Ausfüllen von Formularen, geben Auskünfte zu städtischen Ämtern und Dienststellen und…",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/buergerinformation-am-freitag-zu",
-      "published": "2026-11-25T07:33:43.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/dreikoenigskonzert-2027-drei-facetten-eine-leidenschaft",
