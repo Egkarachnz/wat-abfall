@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T04:24:37.059Z",
+  "fetchedAt": "2026-12-08T21:23:44.524Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -16,6 +16,38 @@
   },
   "stale": [],
   "news": [
+    {
+      "id": "augsburg:news-19025",
+      "source": "augsburg",
+      "title": "„Ich“ – Brechtfestival vom 19. bis 28. Februar",
+      "summary": "Das Brechtfestival Augsburg findet vom 19. bis 28. Februar 2027 statt. Unter dem Motto „Ich“ geht es um die Fragen „Was kann ich tun, was verändern, was in der Welt bewegen?“ Das Festival umfasst 65 Veranstaltungen an 14 Orten. Rund 120 Gäste und lokale Partner beteiligen sich.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/ich-brechtfestival-vom-19-bis-28-februar",
+      "published": "2026-12-08T15:27:00.000Z"
+    },
+    {
+      "id": "augsburg:news-19026",
+      "source": "augsburg",
+      "title": "Stadtwaldbäche: Kies und Holz für bessere Lebensräume",
+      "summary": "Im Rahmen des EU-geförderten Projekts LIFE Stadt-Wald-Bäche erhalten Stempflebach und Brunnenbach auf einer Strecke von rund 1,3 km Strukturelemente, die für vielfältigere Strömungsverhältnisse sorgen. Damit werden die Lebensbereiche dort ökologisch aufgewertet.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/an-stempflebach-und-brunnenbach-wird-gearbeitet",
+      "published": "2026-12-08T14:53:00.000Z"
+    },
+    {
+      "id": "koenigsbrunn:nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
+      "source": "koenigsbrunn",
+      "title": "Wasserzählerstand: ablesen und melden bis 18. Dezember 2026: per Rückmelde-Karte oder Online-Formular",
+      "summary": "Die Stände der Wasserzähler werden wie auch in den vergangenen Jahren nicht durch die Mitarbeitenden der Stadtwerke Königsbrunn vor Ort abgelesen. Grundstückseigentümer bzw. Gebührenpflichtige müssen den Wasserzählerstand auch im Jahr 2026 selbst ablesen.",
+      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
+      "published": "2026-12-08T14:01:00.000Z"
+    },
+    {
+      "id": "koenigsbrunn:nachrichten/artikel/eisflaechen-ilsesee-und-lautersee",
+      "source": "koenigsbrunn",
+      "title": "Eisflächen Ilsesee und Lautersee",
+      "summary": "Betreten und Befahren verboten Seit 1. Oktober 2024 gilt die Eisflächenverordnung (EisVO) der Stadt Augsburg: Damit ist es verboten, im Winter Eisflächen auf allen oberirdischen Gewässern zu betreten oder zu befahren.",
+      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/eisflaechen-ilsesee-und-lautersee",
+      "published": "2026-12-08T10:53:13.000Z"
+    },
     {
       "id": "augsburg:news-19022",
       "source": "augsburg",
@@ -65,12 +97,12 @@
       "published": "2026-12-03T08:16:18.000Z"
     },
     {
-      "id": "koenigsbrunn:nachrichten/artikel/koenigsbrunner-niklausmarkt-3-bis-6-dezember-2026",
+      "id": "koenigsbrunn:nachrichten/artikel/sportlerehrung-fuer-das-jahr-2026-anmeldefrist",
       "source": "koenigsbrunn",
-      "title": "Königsbrunner Niklausmarkt: 3. bis 6. Dezember 2026",
-      "summary": "Zauberhafte Adventsstimmung | Gemeinsames Singen am 4. Dezember für alle Niklausmarkt-Besucher! Wenn der Duft von frischer Tanne, Glühwein, Lebkuchen, Bratwürstchen und anderen Leckereien in der Luft liegt, dann ist es wieder Zeit für unseren Königsbrunner Niklausmarkt – dieses Jahr von Donnerstag,…",
-      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/koenigsbrunner-niklausmarkt-3-bis-6-dezember-2026",
-      "published": "2026-12-02T16:03:00.000Z"
+      "title": "Sportlerehrung für das Jahr 2026: Anmeldefrist bis spätestens 12. Februar 2027",
+      "summary": "Herausragende Sportlerinnen und Sportler für Ehrung gesucht! Die Stadt Königsbrunn zeichnet seit vielen Jahren ihre erfolgreichsten Sportler aus. Hierzu bitten wir die Verantwortlichen in den Sportvereinen, uns ihre herausragenden Sportlerinnen und Sportler zu melden. Welche Sportler werden geehrt?",
+      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/sportlerehrung-fuer-das-jahr-2026-anmeldefrist",
+      "published": "2026-12-03T05:51:00.000Z"
     },
     {
       "id": "augsburg:news-19006",
@@ -153,44 +185,12 @@
       "published": "2026-11-27T09:17:09.000Z"
     },
     {
-      "id": "augsburg:news-18996",
-      "source": "augsburg",
-      "title": "Adventszeit im Botanischen Garten",
-      "summary": "Im Advent bietet der Botanische Garten Augsburg einen stimmungsvollen Rahmen, um die Natur in der kalten Jahreszeit neu zu erleben. Winterliche Gartenbilder, Ausstellungen, musikalische Programmpunkte und Familienangebote verbinden Naturgenuss mit vorweihnachtlicher Atmosphäre und laden zum…",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/adventszeit-im-botanischen-garten",
-      "published": "2026-11-27T08:54:32.000Z"
-    },
-    {
-      "id": "augsburg:news-18992",
-      "source": "augsburg",
-      "title": "600 neue Bäume für Augsburg",
-      "summary": "In der neuen Grünanlage „Zentrale Mitte“ im Innovationspark werden gerade 430 Bäume gepflanzt. Weitere 170 Bäume folgen im Frühjahr 2027. Durch die Bäume erhält die Anlage ihren künftigen Charakter.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/600-neue-baeume-fuer-augsburg",
-      "published": "2026-11-27T08:11:43.000Z"
-    },
-    {
       "id": "koenigsbrunn:nachrichten/artikel/dreikoenigskonzert-2027-drei-facetten-eine-leidenschaft",
       "source": "koenigsbrunn",
       "title": "Dreikönigskonzert 2027: \"Drei Facetten – eine Leidenschaft\"",
       "summary": "Vorverkauf seit Montag, 16. November 2026 Im Kulturbüro Königsbrunn hat am Montag, 16. November 2026, der Kartenvorverkauf für das Dreikönigskonzert 2026 begonnen. Am Mittwoch, 6. Januar 2027 präsentiert das Kulturbüro Königsbrunn ein außergewöhnliches Konzerthighlight.",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/dreikoenigskonzert-2027-drei-facetten-eine-leidenschaft",
       "published": "2026-11-24T10:01:29.000Z"
-    },
-    {
-      "id": "koenigsbrunn:nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
-      "source": "koenigsbrunn",
-      "title": "Wasserzählerstand: ablesen und melden bis 18. Dezember 2026: per Rückmelde-Karte oder Online-Formular",
-      "summary": "Die Stände der Wasserzähler werden wie auch in den vergangenen Jahren nicht durch die Mitarbeitenden der Stadtwerke Königsbrunn vor Ort abgelesen. Grundstückseigentümer bzw. Gebührenpflichtige müssen den Wasserzählerstand auch im Jahr 2026 selbst ablesen.",
-      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
-      "published": "2026-11-23T14:01:00.000Z"
-    },
-    {
-      "id": "koenigsbrunn:nachrichten/artikel/sportlerehrung-fuer-das-jahr-2026-anmeldefrist",
-      "source": "koenigsbrunn",
-      "title": "Sportlerehrung für das Jahr 2026: Anmeldefrist bis spätestens 12. Februar 2027",
-      "summary": "Herausragende Sportlerinnen und Sportler für Ehrung gesucht! Die Stadt Königsbrunn zeichnet seit vielen Jahren ihre erfolgreichsten Sportler aus. Hierzu bitten wir die Verantwortlichen in den Sportvereinen, uns ihre herausragenden Sportlerinnen und Sportler zu melden. Welche Sportler werden geehrt?",
-      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/sportlerehrung-fuer-das-jahr-2026-anmeldefrist",
-      "published": "2026-11-23T05:51:00.000Z"
     },
     {
       "id": "koenigsbrunn:leben-erleben/sport/oeffentliches-schwimmen-im-gymnasium-koenigsbrunn",
@@ -207,6 +207,14 @@
       "summary": "... als Haupt- oder Nebenwohnung anmelden. Wer nach Königsbrunn zieht oder innerhalb der Stadt umzieht, kann seine neue Adresse nun bequem von zu Hause aus anmelden – ganz ohne Termin im Einwohnermeldeamt.",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/wohnsitzanmeldung-jetzt-bequem-online",
       "published": "2026-11-17T09:11:00.000Z"
+    },
+    {
+      "id": "koenigsbrunn:nachrichten/artikel/koenigsbrunner-niklausmarkt-3-bis-6-dezember-2026",
+      "source": "koenigsbrunn",
+      "title": "Königsbrunner Niklausmarkt: 3. bis 6. Dezember 2026",
+      "summary": "Zauberhafte Adventsstimmung | Gemeinsames Singen am 4. Dezember für alle Niklausmarkt-Besucher! Wenn der Duft von frischer Tanne, Glühwein, Lebkuchen, Bratwürstchen und anderen Leckereien in der Luft liegt, dann ist es wieder Zeit für unseren Königsbrunner Niklausmarkt – dieses Jahr von Donnerstag,…",
+      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/koenigsbrunner-niklausmarkt-3-bis-6-dezember-2026",
+      "published": "2026-11-10T16:03:00.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/schulbus-linien-fahrplaene-fuer-das-schuljahr-2026-2027",
@@ -247,14 +255,6 @@
       "summary": "Von Mittwoch, 23. Dezember 2026, bis einschließlich Sonntag, 3. Januar 2027 Zusätzlich zu Heiligabend, und Silvester weisen wir auf drei Schließtage der Königsbrunner Stadtverwaltung nach den Weihnachtsfeiertagen hin: Montag, 28. Dezember 2026 Dienstag, 29. Dezember 2026 Mittwoch, 30.",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/schliesstage-der-stadtverwaltung-und-ihrer-aussenstellen",
       "published": "2026-10-21T09:42:46.000Z"
-    },
-    {
-      "id": "koenigsbrunn:nachrichten/artikel/koenigsbrunner-archivherbst-ausstellung-alte-heimat-neue-heimat-koenigsbrunn",
-      "source": "koenigsbrunn",
-      "title": "Königsbrunner Archivherbst: Ausstellung \"Alte Heimat – neue Heimat Königsbrunn”",
-      "summary": "Vernissage am 12. November 2026. Ausstellungszeitraum: 13. November bis 15. Dezember 2026. Die diesjährige Ausstellung widmet sich dem Thema “Heimat” und blickt auf Königsbrunn als neue und sich immer wandelnde Heimat. Was macht Heimat aus?",
-      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/koenigsbrunner-archivherbst-ausstellung-alte-heimat-neue-heimat-koenigsbrunn",
-      "published": "2026-10-20T13:55:00.000Z"
     }
   ],
   "events": [
