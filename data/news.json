@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T21:23:44.524Z",
+  "fetchedAt": "2026-12-09T16:48:27.479Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -16,6 +16,14 @@
   },
   "stale": [],
   "news": [
+    {
+      "id": "augsburg:news-19029",
+      "source": "augsburg",
+      "title": "Lückenschluss PLUS: Rosenaustraße ab Montag wieder befahrbar",
+      "summary": "Nach Monaten intensiver Bauarbeiten wird die Rosenaustraße im Laufe des Montags, 14. Dezember, wieder für den Verkehr freigegeben. Damit erreichen die Stadt und Stadtwerke Augsburg (swa) beim Projekt „Lückenschluss PLUS“ einen weiteren Meilenstein.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/lueckenschluss-plus-rosenaustrasse-ab-montag-wieder-befahrbar",
+      "published": "2026-12-09T08:04:11.000Z"
+    },
     {
       "id": "augsburg:news-19025",
       "source": "augsburg",
@@ -167,14 +175,6 @@
       "summary": "An zwei Standorten im Stadtgebiet ergreift die Stadt ab Dezember Maßnahmen, um Saatkrähenkolonien zu vergrämen. Für den Pilotversuch hat die Regierung von Schwaben eine artenschutzrechtliche Ausnahmegenehmigung erteilt. Hintergrund für das Vorgehen sind seit Jahren bestehende Probleme.",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/problem-saatkraehen-stadt-startet-pilotversuch",
       "published": "2026-11-27T10:01:02.000Z"
-    },
-    {
-      "id": "augsburg:news-18998",
-      "source": "augsburg",
-      "title": "Kunstförderpreis an acht Talente verliehen",
-      "summary": "Am Mittwochabend, 25. November, hat die Stadt Augsburg zum 67. Mal den Kunstförderpreis verliehen. Damit wurden herausragende junge Künstlerinnen und Künstler für ihre Leistungen ausgezeichnet.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/kunstfoerderpreis-an-acht-talente-verliehen",
-      "published": "2026-11-27T09:39:03.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/abholung-der-weihnachtsbaeume-ab-11-januar-2027",
