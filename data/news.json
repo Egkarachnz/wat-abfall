@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T16:48:27.479Z",
+  "fetchedAt": "2026-12-10T18:16:34.646Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -16,6 +16,14 @@
   },
   "stale": [],
   "news": [
+    {
+      "id": "augsburg:news-19033",
+      "source": "augsburg",
+      "title": "Heilig-Geist-Kapelle: Orgelempore originalgetreu restauriert",
+      "summary": "Die Heilig-Geist-Kapelle in der Spitalgasse gehört zu den bedeutendsten Renaissance-Bauwerken Augsburgs. Die originalgetreue Restaurierung der historische Orgelempore ist jetzt abgeschlossen. Möglich wurde das durch eine Kooperation von Stiftungsamt und Wollschläger-Stiftung.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/heilig-geist-kapelle-orgelempore-originalgetreu-restauriert",
+      "published": "2026-12-10T10:12:11.000Z"
+    },
     {
       "id": "augsburg:news-19029",
       "source": "augsburg",
@@ -167,14 +175,6 @@
       "summary": "Die Stadt Augsburg führt ab 1. Januar 2027 den Zuschuss zum Deutschlandticket wieder ein. Das hat der Stadtrat am gestrigen Donnerstag beschlossen. Sozialleistungsberechtigte Bürgerinnen und Bürger können das ÖPNV-Sozialticket ab sofort beantragen. Der Zuschuss beträgt weiterhin 19 Euro pro Monat.",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/oepnv-sozialticket-kommt-ab-januar-zurueck",
       "published": "2026-11-27T12:03:00.000Z"
-    },
-    {
-      "id": "augsburg:news-18999",
-      "source": "augsburg",
-      "title": "Problem Saatkrähen: Stadt startet Pilotversuch",
-      "summary": "An zwei Standorten im Stadtgebiet ergreift die Stadt ab Dezember Maßnahmen, um Saatkrähenkolonien zu vergrämen. Für den Pilotversuch hat die Regierung von Schwaben eine artenschutzrechtliche Ausnahmegenehmigung erteilt. Hintergrund für das Vorgehen sind seit Jahren bestehende Probleme.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/problem-saatkraehen-stadt-startet-pilotversuch",
-      "published": "2026-11-27T10:01:02.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/abholung-der-weihnachtsbaeume-ab-11-januar-2027",
