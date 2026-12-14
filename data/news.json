@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T19:38:33.529Z",
+  "fetchedAt": "2026-12-14T19:21:03.206Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -16,6 +16,14 @@
   },
   "stale": [],
   "news": [
+    {
+      "id": "koenigsbrunn:nachrichten/artikel/waermebildaufnahmen-im-stadtgebiet",
+      "source": "koenigsbrunn",
+      "title": "Wärmebildaufnahmen im Stadtgebiet zur Erstellung einer Wärmelandkarte. Individuelle Energieberichte auf Anfrage.",
+      "summary": "Die Stadt Königsbrunn und die MVV Regioplan GmbH erfassen in der Heizperiode 2026/27 im Stadtgebiet mit Wärmebildkameras Fassaden und Dächer. Das gemeinsame Thermografieprojekt CLIMAP soll zeigen, wo Gebäude möglicherweise Wärme verlieren.",
+      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/waermebildaufnahmen-im-stadtgebiet",
+      "published": "2026-12-14T10:57:27.000Z"
+    },
     {
       "id": "koenigsbrunn:nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
       "source": "koenigsbrunn",
@@ -247,14 +255,6 @@
       "summary": "Anmeldefrist: 4. bis 12. November 2026 | Für Kinder von drei bis zwölf Jahren Auch dieses Jahr heißt es wieder: An die Stiefel, fertig, los …! Macht mit bei der zweiten Königsbrunner Niklausstiefel-Aktion: Eine spannende Entdeckungstour durch die weihnachtliche Königsbrunner Innenstadt und ein…",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/koenigsbrunner-niklausstiefel-aktion-2026",
       "published": "2026-10-27T05:58:12.000Z"
-    },
-    {
-      "id": "koenigsbrunn:nachrichten/artikel/schliesstage-der-stadtverwaltung-und-ihrer-aussenstellen",
-      "source": "koenigsbrunn",
-      "title": "Schließtage der Stadtverwaltung und ihrer Außenstellen",
-      "summary": "Von Mittwoch, 23. Dezember 2026, bis einschließlich Sonntag, 3. Januar 2027 Zusätzlich zu Heiligabend, und Silvester weisen wir auf drei Schließtage der Königsbrunner Stadtverwaltung nach den Weihnachtsfeiertagen hin: Montag, 28. Dezember 2026 Dienstag, 29. Dezember 2026 Mittwoch, 30.",
-      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/schliesstage-der-stadtverwaltung-und-ihrer-aussenstellen",
-      "published": "2026-10-21T09:42:46.000Z"
     }
   ],
   "events": [
