@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T19:21:03.206Z",
+  "fetchedAt": "2026-12-15T23:11:10.695Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -16,6 +16,14 @@
   },
   "stale": [],
   "news": [
+    {
+      "id": "koenigsbrunn:nachrichten/artikel/wochenmarkt-19-dezember-2026-letzter-verkauf-im-aktuellen-jahr",
+      "source": "koenigsbrunn",
+      "title": "Wochenmarkt: 19. Dezember 2026 letzter Verkauf im aktuellen Jahr",
+      "summary": "Nach einer Winterpause geht es am 9. Januar 2027 weiter. Noch einmal frisches Obst und Gemüse, regionale Leckereien und allerlei Köstlichkeiten einkaufen, bevor es in die kleine Winterpause geht. Am Samstag, 19.",
+      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/wochenmarkt-19-dezember-2026-letzter-verkauf-im-aktuellen-jahr",
+      "published": "2026-12-15T10:43:57.000Z"
+    },
     {
       "id": "koenigsbrunn:nachrichten/artikel/waermebildaufnahmen-im-stadtgebiet",
       "source": "koenigsbrunn",
@@ -247,28 +255,9 @@
       "summary": "Gut besucht, vielfältige Themen und ein umfangreicher Polizeibericht Rund 160 Königsbrunnerinnen und Königsbrunner sowie Mitglieder des Stadtrates und der Stadtverwaltung nahmen am Mittwoch, 28. Oktober 2026, an der diesjährigen Bürgerversammlung teil.",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/das-war-die-buergerversammlung-2026",
       "published": "2026-10-29T10:46:12.000Z"
-    },
-    {
-      "id": "koenigsbrunn:nachrichten/artikel/koenigsbrunner-niklausstiefel-aktion-2026",
-      "source": "koenigsbrunn",
-      "title": "Königsbrunner Niklausstiefel-Aktion 2026",
-      "summary": "Anmeldefrist: 4. bis 12. November 2026 | Für Kinder von drei bis zwölf Jahren Auch dieses Jahr heißt es wieder: An die Stiefel, fertig, los …! Macht mit bei der zweiten Königsbrunner Niklausstiefel-Aktion: Eine spannende Entdeckungstour durch die weihnachtliche Königsbrunner Innenstadt und ein…",
-      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/koenigsbrunner-niklausstiefel-aktion-2026",
-      "published": "2026-10-27T05:58:12.000Z"
     }
   ],
   "events": [
-    {
-      "id": "koenigsbrunn:veranstaltungen/veranstaltung/koenigsbrunner-archivherbst-ausstellung",
-      "source": "koenigsbrunn",
-      "title": "Königsbrunner Archivherbst: Ausstellung zum Thema \"Alte Heimat – neue Heimat Königsbrunn\"",
-      "start": "2026-11-13T08:00",
-      "end": "2026-12-15T15:30",
-      "place": "Bürgerservicezentrum, Marktstraße 3 a, 86343 Königsbrunn",
-      "summary": "",
-      "category": "Ausstellung",
-      "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/koenigsbrunner-archivherbst-ausstellung"
-    },
     {
       "id": "koenigsbrunn:veranstaltungen/veranstaltung/adventsbasteln-fuer-alle",
       "source": "koenigsbrunn",
