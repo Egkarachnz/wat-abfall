@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T23:11:10.695Z",
+  "fetchedAt": "2026-12-16T14:26:21.036Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -16,6 +16,14 @@
   },
   "stale": [],
   "news": [
+    {
+      "id": "augsburg:news-19040",
+      "source": "augsburg",
+      "title": "Live-Stream aus dem Stadtrat",
+      "summary": "Am Donnerstag, 17. Dezember, kommt der Stadtrat im Rathaus zusammen. Die öffentliche Sitzung beginnt um 9 Uhr. Wir übertragen wie immer live. Die Sitzung findet im Großen Sitzungssaal des Rathauses im Oberen Fletz (1. Obergeschoss) statt.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/live-stream-aus-dem-stadtrat",
+      "published": "2026-12-16T08:58:40.000Z"
+    },
     {
       "id": "koenigsbrunn:nachrichten/artikel/wochenmarkt-19-dezember-2026-letzter-verkauf-im-aktuellen-jahr",
       "source": "koenigsbrunn",
@@ -167,14 +175,6 @@
       "summary": "In wenigen Tagen ist der Kastenturm für die Öffentlichkeit zugänglich. Der historische Wasserturm gehört zum Wasserwerk am Roten Tor und gehört damit zum Augsburger Welterbe. Der wurde zuletzt umfassend saniert. Die erste öffentliche Führung ist am 13. Dezember.",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/welterbe-objekt-kastenturm-kann-besichtigt-werden",
       "published": "2026-12-01T09:42:20.000Z"
-    },
-    {
-      "id": "augsburg:news-19000",
-      "source": "augsburg",
-      "title": "Grünes Licht für nächste Bauphase des Staatstheaters",
-      "summary": "Der Stadtrat hat in seiner Sitzung am Donnerstag, 26. November, den optimierten Planungen für das neue Betriebsgebäude und das Kleine Haus zugestimmt. Diese hatte das Architekturbüro HENN nach der Übernahme des Projekts im vergangenen Jahr entwickelt.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/gruenes-licht-fuer-naechste-bauphase-des-staatstheaters",
-      "published": "2026-11-30T12:47:47.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/eisflaechen-ilsesee-und-lautersee",
