@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T14:26:21.036Z",
+  "fetchedAt": "2026-12-16T22:38:50.942Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -16,6 +16,14 @@
   },
   "stale": [],
   "news": [
+    {
+      "id": "augsburg:news-19041",
+      "source": "augsburg",
+      "title": "25 Millionen für Wohnungen in Augsburg",
+      "summary": "Die Stadt Augsburg bekommt 25 Millionen Euro für bezahlbare Wohnungen. Das Geld stammt aus der staatlichen Wohnraumförderung des Freistaats Bayern. Fördermittel für neuen Wohnraum und Modernisierungen Mit den bereitgestellten Mitteln können rund 60 neue geförderte Wohneinheiten entstehen.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/25-millionen-fuer-wohnungen-in-augsburg",
+      "published": "2026-12-16T15:05:39.000Z"
+    },
     {
       "id": "augsburg:news-19040",
       "source": "augsburg",
@@ -167,14 +175,6 @@
       "summary": "Vergangene Woche gab der Stadtrat grünes Licht für die nächste Bauphase des Staatstheaters; am heutigen Mittwoch wurde der Grundstein für das neue Betriebsgebäude gelegt.",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/grundstein-fuer-staatstheater-betriebsgebaeude-ist-gelegt",
       "published": "2026-12-02T13:24:12.000Z"
-    },
-    {
-      "id": "augsburg:news-19005",
-      "source": "augsburg",
-      "title": "Welterbe-Objekt Kastenturm kann besichtigt werden",
-      "summary": "In wenigen Tagen ist der Kastenturm für die Öffentlichkeit zugänglich. Der historische Wasserturm gehört zum Wasserwerk am Roten Tor und gehört damit zum Augsburger Welterbe. Der wurde zuletzt umfassend saniert. Die erste öffentliche Führung ist am 13. Dezember.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/welterbe-objekt-kastenturm-kann-besichtigt-werden",
-      "published": "2026-12-01T09:42:20.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/eisflaechen-ilsesee-und-lautersee",
