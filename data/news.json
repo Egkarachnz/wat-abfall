@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T22:38:50.942Z",
+  "fetchedAt": "2026-12-17T09:54:43.488Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -17,20 +17,36 @@
   "stale": [],
   "news": [
     {
+      "id": "koenigsbrunn:nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
+      "source": "koenigsbrunn",
+      "title": "Wasserzählerstand: ablesen und melden bis 18. Dezember 2026: per Rückmelde-Karte oder Online-Formular",
+      "summary": "Die Stände der Wasserzähler werden wie auch in den vergangenen Jahren nicht durch die Mitarbeitenden der Stadtwerke Königsbrunn vor Ort abgelesen. Grundstückseigentümer bzw. Gebührenpflichtige müssen den Wasserzählerstand auch im Jahr 2026 selbst ablesen.",
+      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
+      "published": "2026-12-17T09:54:15.000Z"
+    },
+    {
+      "id": "augsburg:news-19040",
+      "source": "augsburg",
+      "title": "Live-Stream aus dem Stadtrat",
+      "summary": "Am heutigen Donnerstag, 17. Dezember, kommt der Stadtrat im Rathaus zusammen. Die öffentliche Sitzung beginnt um 9 Uhr. Wir übertragen wie immer live. Die Sitzung findet im Großen Sitzungssaal des Rathauses im Oberen Fletz (1. Obergeschoss) statt.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/live-stream-aus-dem-stadtrat",
+      "published": "2026-12-17T07:47:49.000Z"
+    },
+    {
+      "id": "koenigsbrunn:leben-erleben/kinder-jugendliche/kinderbetreuung/anmeldung-fuer-einen-kinderbetreuungsplatz",
+      "source": "koenigsbrunn",
+      "title": "Kinderbetreuungsplatz für 2027/2028: Zentrales Online-Anmeldeverfahren",
+      "summary": "Bedarfsmeldung möglich vom 1. Januar (ab ca. 12:00 Uhr) bis zum 21. Februar 2027 (23:59 Uhr)",
+      "url": "https://www.koenigsbrunn.de/leben-erleben/kinder-jugendliche/kinderbetreuung/anmeldung-fuer-einen-kinderbetreuungsplatz",
+      "published": "2026-12-17T06:54:00.000Z"
+    },
+    {
       "id": "augsburg:news-19041",
       "source": "augsburg",
       "title": "25 Millionen für Wohnungen in Augsburg",
       "summary": "Die Stadt Augsburg bekommt 25 Millionen Euro für bezahlbare Wohnungen. Das Geld stammt aus der staatlichen Wohnraumförderung des Freistaats Bayern. Fördermittel für neuen Wohnraum und Modernisierungen Mit den bereitgestellten Mitteln können rund 60 neue geförderte Wohneinheiten entstehen.",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/25-millionen-fuer-wohnungen-in-augsburg",
       "published": "2026-12-16T15:05:39.000Z"
-    },
-    {
-      "id": "augsburg:news-19040",
-      "source": "augsburg",
-      "title": "Live-Stream aus dem Stadtrat",
-      "summary": "Am Donnerstag, 17. Dezember, kommt der Stadtrat im Rathaus zusammen. Die öffentliche Sitzung beginnt um 9 Uhr. Wir übertragen wie immer live. Die Sitzung findet im Großen Sitzungssaal des Rathauses im Oberen Fletz (1. Obergeschoss) statt.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/live-stream-aus-dem-stadtrat",
-      "published": "2026-12-16T08:58:40.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/wochenmarkt-19-dezember-2026-letzter-verkauf-im-aktuellen-jahr",
@@ -47,14 +63,6 @@
       "summary": "Die Stadt Königsbrunn und die MVV Regioplan GmbH erfassen in der Heizperiode 2026/27 im Stadtgebiet mit Wärmebildkameras Fassaden und Dächer. Das gemeinsame Thermografieprojekt CLIMAP soll zeigen, wo Gebäude möglicherweise Wärme verlieren.",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/waermebildaufnahmen-im-stadtgebiet",
       "published": "2026-12-14T10:57:27.000Z"
-    },
-    {
-      "id": "koenigsbrunn:nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
-      "source": "koenigsbrunn",
-      "title": "Wasserzählerstand: ablesen und melden bis 18. Dezember 2026: per Rückmelde-Karte oder Online-Formular",
-      "summary": "Die Stände der Wasserzähler werden wie auch in den vergangenen Jahren nicht durch die Mitarbeitenden der Stadtwerke Königsbrunn vor Ort abgelesen. Grundstückseigentümer bzw. Gebührenpflichtige müssen den Wasserzählerstand auch im Jahr 2026 selbst ablesen.",
-      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
-      "published": "2026-12-11T10:40:31.000Z"
     },
     {
       "id": "augsburg:news-19034",
@@ -119,14 +127,6 @@
       "summary": "Memory, Gutscheine, Trinkflaschen: In der Bürgerinfo am Rathausplatz gibt es viele Geschenkideen mit Augsburg-Bezug, die unterm Christbaum landen können.",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/ein-stueck-augsburg-zum-fest",
       "published": "2026-12-07T10:47:09.000Z"
-    },
-    {
-      "id": "koenigsbrunn:leben-erleben/kinder-jugendliche/kinderbetreuung/anmeldung-fuer-einen-kinderbetreuungsplatz",
-      "source": "koenigsbrunn",
-      "title": "Kinderbetreuungsplatz für 2027/2028: Zentrales Online-Anmeldeverfahren",
-      "summary": "Bedarfsmeldung möglich vom 1. Januar (ab ca. 12:00 Uhr) bis zum 21. Februar 2027 (23:59 Uhr)",
-      "url": "https://www.koenigsbrunn.de/leben-erleben/kinder-jugendliche/kinderbetreuung/anmeldung-fuer-einen-kinderbetreuungsplatz",
-      "published": "2026-12-07T10:41:00.000Z"
     },
     {
       "id": "augsburg:news-19017",
@@ -279,6 +279,83 @@
       "summary": "\"Drei Facetten – eine Leidenschaft\" Blasorchester Königsbrunn, Benedikt Linus Bader und TSC Dancepoint",
       "category": "Konzerte",
       "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/dreikoenigskonzert-2027"
+    },
+    {
+      "id": "koenigsbrunn:veranstaltungen/veranstaltung/vernissage-zur-ausstellung-50-jahre-cck-fantasia",
+      "source": "koenigsbrunn",
+      "title": "Vernissage zur Ausstellung \"50 Jahre CCK Fantasia\"",
+      "start": "2027-01-13T19:00",
+      "end": null,
+      "place": "Bürgerservicezentrum: Marktstraße 3a, 86343 Königsbrunn",
+      "summary": "Eine Zeitreise durch die Vereinsgeschichte des CCK Fantasia Königsbrunn",
+      "category": "Ausstellung",
+      "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/vernissage-zur-ausstellung-50-jahre-cck-fantasia"
+    },
+    {
+      "id": "koenigsbrunn:veranstaltungen/veranstaltung/ausstellung-zu-50-jahre-cck-fantasia",
+      "source": "koenigsbrunn",
+      "title": "Ausstellung zu \"50 Jahre CCK Fantasia\"",
+      "start": "2027-01-14T08:00",
+      "end": "2027-02-09T15:30",
+      "place": "Bürgerservicezentrum, Marktstraße 3 a, 86343 Königsbrunn",
+      "summary": "Eine Zeitreise durch die Vereinsgeschichte",
+      "category": "Jubiläum",
+      "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/ausstellung-zu-50-jahre-cck-fantasia"
+    },
+    {
+      "id": "koenigsbrunn:veranstaltungen/veranstaltung/oekumenischer-neujahrsempfang",
+      "source": "koenigsbrunn",
+      "title": "Ökumenischer Neujahrsempfang",
+      "start": "2027-01-16T17:00",
+      "end": null,
+      "place": "St. Johanneskirche und Gemeindezentrum St. Johanne: Bgm.-Wohlfarth-Str. 96, 86343 Königsbrunn",
+      "summary": "Herzliche Einladung zum Neujahrsempfang / Neujahrsgottesdienst der Evang.-Luth. Kirchengemeinde und der Katholischen Pfarrgemeinde Königsbrunn",
+      "category": "Vortrag",
+      "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/oekumenischer-neujahrsempfang"
+    },
+    {
+      "id": "koenigsbrunn:veranstaltungen/veranstaltung/death-cafe-1",
+      "source": "koenigsbrunn",
+      "title": "Death Café",
+      "start": "2027-02-03T16:00",
+      "end": null,
+      "place": "Stadtbücherei, Schwabenstraße 43, 86343 Königsbrunn",
+      "summary": "Café T.O.D. – eine Kooperationsveranstaltung mit dem Hospizverein Christrose e.V. | das Thema, über das offen diskutiert wird, ist nicht festgelegt.",
+      "category": "Bildung",
+      "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/death-cafe-1"
+    },
+    {
+      "id": "koenigsbrunn:veranstaltungen/veranstaltung/die-chance-ein-buch-zu-loben",
+      "source": "koenigsbrunn",
+      "title": "Die Chance, ein Buch zu loben",
+      "start": "2027-03-17T19:00",
+      "end": null,
+      "place": "Stadtbücherei: Schwabenstraße 43, 86343 Königsbrunn",
+      "summary": "Buchloberinnen und Buchlober präsentieren ihre Liebligsbücher. Eine Zauberkünstlerin und Live-Musik runden den Abend ab.",
+      "category": "Freizeit",
+      "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/die-chance-ein-buch-zu-loben"
+    },
+    {
+      "id": "koenigsbrunn:veranstaltungen/veranstaltung/vino-rosso-mit-einer-prise-mord",
+      "source": "koenigsbrunn",
+      "title": "Vino Rosso mit einer Prise Mord",
+      "start": "2027-04-07T19:00",
+      "end": null,
+      "place": "Stadtbücherei: Schwabenstraße 43, 86343 Königsbrunn",
+      "summary": "Premierenlesung mit Gudrun Grägel",
+      "category": "Freizeit",
+      "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/vino-rosso-mit-einer-prise-mord"
+    },
+    {
+      "id": "koenigsbrunn:veranstaltungen/veranstaltung/koenigsbrunner-campus-1",
+      "source": "koenigsbrunn",
+      "title": "Königsbrunner Campus",
+      "start": "2027-04-08T19:00",
+      "end": null,
+      "place": "Infopavillon 955, Alter Postweg 1, 86343 Königsbrunn",
+      "summary": "Populärwissenschaftliche Ringvorlesung mit Sabrina Linsmaier M.Sc., Resource Lab, Institut für Materials Resource Management, Zentrum für Klimaresilienz",
+      "category": "Freizeit",
+      "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/koenigsbrunner-campus-1"
     }
   ]
 }
