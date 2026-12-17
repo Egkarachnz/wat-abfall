@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T09:54:43.488Z",
+  "fetchedAt": "2026-12-17T19:45:27.064Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -17,20 +17,28 @@
   "stale": [],
   "news": [
     {
+      "id": "augsburg:news-19051",
+      "source": "augsburg",
+      "title": "Öffnungszeiten der Stadtverwaltung zwischen den Feiertagen",
+      "summary": "Aufgrund der Feiertage rund um Weihnachten und Neujahr haben einige Ämter und Dienststellen in den kommenden Wochen veränderte Öffnungszeiten. Bürgerinformation: 21.–23. Dezember: 07:30–16:00 Uhr 24. Dezember: geschlossen 01.–06. Januar: geschlossen 08. Januar: geschlossen 12.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/oeffnungszeiten-der-stadtverwaltung-zwischen-den-feiertagen",
+      "published": "2026-12-17T15:38:32.000Z"
+    },
+    {
+      "id": "koenigsbrunn:nachrichten/artikel/schliesstage-der-stadtverwaltung-und-ihrer-aussenstellen",
+      "source": "koenigsbrunn",
+      "title": "Schließtage der Stadtverwaltung und ihrer Außenstellen",
+      "summary": "Von Mittwoch, 23. Dezember 2026, bis einschließlich Sonntag, 3. Januar 2027 Zusätzlich zu Heiligabend und Silvester weisen wir auf drei Schließtage der Königsbrunner Stadtverwaltung nach den Weihnachtsfeiertagen hin: Montag, 28. Dezember 2026 Dienstag, 29. Dezember 2026 Mittwoch, 30.",
+      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/schliesstage-der-stadtverwaltung-und-ihrer-aussenstellen",
+      "published": "2026-12-17T10:42:00.000Z"
+    },
+    {
       "id": "koenigsbrunn:nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
       "source": "koenigsbrunn",
       "title": "Wasserzählerstand: ablesen und melden bis 18. Dezember 2026: per Rückmelde-Karte oder Online-Formular",
       "summary": "Die Stände der Wasserzähler werden wie auch in den vergangenen Jahren nicht durch die Mitarbeitenden der Stadtwerke Königsbrunn vor Ort abgelesen. Grundstückseigentümer bzw. Gebührenpflichtige müssen den Wasserzählerstand auch im Jahr 2026 selbst ablesen.",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
       "published": "2026-12-17T09:54:15.000Z"
-    },
-    {
-      "id": "augsburg:news-19040",
-      "source": "augsburg",
-      "title": "Live-Stream aus dem Stadtrat",
-      "summary": "Am heutigen Donnerstag, 17. Dezember, kommt der Stadtrat im Rathaus zusammen. Die öffentliche Sitzung beginnt um 9 Uhr. Wir übertragen wie immer live. Die Sitzung findet im Großen Sitzungssaal des Rathauses im Oberen Fletz (1. Obergeschoss) statt.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/live-stream-aus-dem-stadtrat",
-      "published": "2026-12-17T07:47:49.000Z"
     },
     {
       "id": "koenigsbrunn:leben-erleben/kinder-jugendliche/kinderbetreuung/anmeldung-fuer-einen-kinderbetreuungsplatz",
@@ -247,14 +255,6 @@
       "summary": "Für jede wirtschaftliche Einheit mussten alle Königsbrunner Grundstückseigentümer zum 01.01.2022 beim Finanzamt Augsburg-Land eine Grundsteuererklärung abgeben. Die Bearbeitung dieser Erklärungen und somit die Umsetzung der Grundsteuerreform erfolgte zum 01.01.2025.",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/grundsteuer-wichtige-information-zu-grundsteueraenderungsanzeige-baygrst-5",
       "published": "2026-11-02T09:53:00.000Z"
-    },
-    {
-      "id": "koenigsbrunn:nachrichten/artikel/das-war-die-buergerversammlung-2026",
-      "source": "koenigsbrunn",
-      "title": "Das war die Bürgerversammlung 2026",
-      "summary": "Gut besucht, vielfältige Themen und ein umfangreicher Polizeibericht Rund 160 Königsbrunnerinnen und Königsbrunner sowie Mitglieder des Stadtrates und der Stadtverwaltung nahmen am Mittwoch, 28. Oktober 2026, an der diesjährigen Bürgerversammlung teil.",
-      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/das-war-die-buergerversammlung-2026",
-      "published": "2026-10-29T10:46:12.000Z"
     }
   ],
   "events": [
