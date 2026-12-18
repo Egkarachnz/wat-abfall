@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T19:45:27.064Z",
+  "fetchedAt": "2026-12-18T09:39:32.608Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -17,12 +17,36 @@
   "stale": [],
   "news": [
     {
-      "id": "augsburg:news-19051",
+      "id": "augsburg:news-19050",
       "source": "augsburg",
-      "title": "Öffnungszeiten der Stadtverwaltung zwischen den Feiertagen",
-      "summary": "Aufgrund der Feiertage rund um Weihnachten und Neujahr haben einige Ämter und Dienststellen in den kommenden Wochen veränderte Öffnungszeiten. Bürgerinformation: 21.–23. Dezember: 07:30–16:00 Uhr 24. Dezember: geschlossen 01.–06. Januar: geschlossen 08. Januar: geschlossen 12.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/oeffnungszeiten-der-stadtverwaltung-zwischen-den-feiertagen",
-      "published": "2026-12-17T15:38:32.000Z"
+      "title": "Christkindlesmarkt-Finale mit Christkind",
+      "summary": "Bis Heiligabend hat der Christkindlesmarkt geöffnet. Am 23. Dezember findet die große Abschlussveranstaltung statt. Erstmals kommt das Christkind höchstpersönlich zu Besuch. Vier Wochen Christkindlesmarkt liegen bereits hinter uns. Jetzt steht das Finale an.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/christkindlesmarkt-finale-mit-christkind",
+      "published": "2026-12-18T08:56:08.000Z"
+    },
+    {
+      "id": "augsburg:news-19053",
+      "source": "augsburg",
+      "title": "Aktion „Füreinander!“: Das sind die Gewinnerinnen",
+      "summary": "Brigitte Beck und Brigitte Wenninger sind die diesjährigen Gewinnerinnen der Anerkennungsaktion „Füreinander!“. Bereits zum sechsten Mal hat das Büro für Bürgerschaftliches Engagement der Stadt Augsburg die Aktion veranstaltet.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/aktionfuereinander-das-sind-die-gewinnerinnen",
+      "published": "2026-12-18T08:27:05.000Z"
+    },
+    {
+      "id": "augsburg:news-19030",
+      "source": "augsburg",
+      "title": "Mehr Schlittschuhlaufen in den Weihnachtsferien",
+      "summary": "Runter vom Sofa – rauf aufs Eis: Die Eisbahnen in Augsburg haben in den Weihnachtsferien längere Öffnungszeiten. Selbst an den Feiertagen ist Schlittschuhfahren möglich. In Augsburg muss sich in den Weihnachtsferien niemand auf dem Sofa langweilen.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/mehr-schlittschuhlaufen-in-den-weihnachtsferien",
+      "published": "2026-12-18T08:23:21.000Z"
+    },
+    {
+      "id": "augsburg:news-19031",
+      "source": "augsburg",
+      "title": "Sportanlage Süd und Ernst-Lehner-Stadion ab 21. Dezember geschlossen",
+      "summary": "Von Montag, 21. Dezember, bis einschließlich Sonntag, 10. Januar, bleiben die Sportanlage Süd und das Ernst-Lehner-Stadion geschlossen. Der beleuchtete Max-Gutmann-Laufpfad ist aber weiterhin offen. Im Zeitraum 21. Dezember bis 10.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/sportanlage-sued-und-ernst-lehner-stadion-ab-21-dezember-geschlossen",
+      "published": "2026-12-18T08:22:57.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/schliesstage-der-stadtverwaltung-und-ihrer-aussenstellen",
@@ -30,7 +54,23 @@
       "title": "Schließtage der Stadtverwaltung und ihrer Außenstellen",
       "summary": "Von Mittwoch, 23. Dezember 2026, bis einschließlich Sonntag, 3. Januar 2027 Zusätzlich zu Heiligabend und Silvester weisen wir auf drei Schließtage der Königsbrunner Stadtverwaltung nach den Weihnachtsfeiertagen hin: Montag, 28. Dezember 2026 Dienstag, 29. Dezember 2026 Mittwoch, 30.",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/schliesstage-der-stadtverwaltung-und-ihrer-aussenstellen",
-      "published": "2026-12-17T10:42:00.000Z"
+      "published": "2026-12-18T08:04:02.000Z"
+    },
+    {
+      "id": "koenigsbrunn:nachrichten/artikel/weihnachtsgruss",
+      "source": "koenigsbrunn",
+      "title": "Weihnachtsgruß der Stadtverwaltung",
+      "summary": "Wir wünschen allen Königsbrunnerinnen und Königsbrunnern sowie allen Gästen und Freunden unserer Stadt frohe Weihnachten und gesegnete Tage! Herzlichst, Ihre Stadtverwaltung Königsbrunn",
+      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/weihnachtsgruss",
+      "published": "2026-12-18T08:02:00.000Z"
+    },
+    {
+      "id": "augsburg:news-19051",
+      "source": "augsburg",
+      "title": "Öffnungszeiten der Stadtverwaltung zwischen den Feiertagen",
+      "summary": "Aufgrund der Feiertage rund um Weihnachten und Neujahr haben einige Ämter und Dienststellen in den kommenden Wochen veränderte Öffnungszeiten. Bürgerinformation: 21.–23. Dezember: 07:30–16:00 Uhr 24. Dezember: geschlossen 01.–06. Januar: geschlossen 08. Januar: geschlossen 12.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/oeffnungszeiten-der-stadtverwaltung-zwischen-den-feiertagen",
+      "published": "2026-12-17T15:38:32.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
@@ -153,52 +193,12 @@
       "published": "2026-12-04T08:40:08.000Z"
     },
     {
-      "id": "augsburg:news-19009",
-      "source": "augsburg",
-      "title": "Shopping Night: So kommen Sie in die Stadt",
-      "summary": "Am Freitag, 4. Dezember, haben die Geschäfte in der Innenstadt länger geöffnet. Es ist wieder Shopping Night. Es wird großer Andrang erwartet. Ob mit Auto, Tram oder Fahrrad: So kommen alle gut in die Stadt. Bei der Shopping Night kann es schnell voll werden.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/shopping-night-so-kommen-sie-in-die-stadt",
-      "published": "2026-12-03T10:40:43.000Z"
-    },
-    {
-      "id": "augsburg:news-18306",
-      "source": "augsburg",
-      "title": "Nicht abgeholte Fundsachen werden online versteigert",
-      "summary": "Rund 100 Fahrräder sowie zahlreiche weitere Fundsachen, die im städtischen Fundbüro nicht abgeholt wurden, kommen ab 3. Dezember, 18 Uhr, unter den Hammer. Dafür wird ein Online-Portal genutzt. Bereits vorab ist das Angebot dort einsehbar.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/nicht-abgeholte-fundsachen-werden-online-versteigert",
-      "published": "2026-12-03T08:16:18.000Z"
-    },
-    {
-      "id": "augsburg:news-19006",
-      "source": "augsburg",
-      "title": "Bunt, schrill, laut: Fasching am Rathausplatz vom 6. bis 9. Februar",
-      "summary": "Verkleidete Kinder, bunte Buden und Musik – so sieht der Rathausplatz Anfang Februar nun doch aus. Dank großem Engagements kann das Faschingstreiben stattfinden. Trotz angespannter Haushaltslage.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/bunt-schrill-laut-fasching-am-rathausplatz-vom-6-bis-9-februar",
-      "published": "2026-12-02T14:02:06.000Z"
-    },
-    {
-      "id": "augsburg:news-19007",
-      "source": "augsburg",
-      "title": "Theater: Grundstein für Betriebsgebäude ist gelegt",
-      "summary": "Vergangene Woche gab der Stadtrat grünes Licht für die nächste Bauphase des Staatstheaters; am heutigen Mittwoch wurde der Grundstein für das neue Betriebsgebäude gelegt.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/grundstein-fuer-staatstheater-betriebsgebaeude-ist-gelegt",
-      "published": "2026-12-02T13:24:12.000Z"
-    },
-    {
       "id": "koenigsbrunn:nachrichten/artikel/eisflaechen-ilsesee-und-lautersee",
       "source": "koenigsbrunn",
       "title": "Eisflächen Ilsesee und Lautersee",
       "summary": "Betreten und Befahren verboten Seit 1. Oktober 2024 gilt die Eisflächenverordnung (EisVO) der Stadt Augsburg: Damit ist es verboten, im Winter Eisflächen auf allen oberirdischen Gewässern zu betreten oder zu befahren.",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/eisflaechen-ilsesee-und-lautersee",
       "published": "2026-11-30T10:41:00.000Z"
-    },
-    {
-      "id": "koenigsbrunn:nachrichten/artikel/weihnachtsgruss",
-      "source": "koenigsbrunn",
-      "title": "Weihnachtsgruß der Stadtverwaltung",
-      "summary": "Wir wünschen allen Königsbrunnerinnen und Königsbrunnern sowie allen Gästen und Freunden unserer Stadt frohe Weihnachten und gesegnete Tage! Herzlichst, Ihre Stadtverwaltung Königsbrunn",
-      "url": "https://www.koenigsbrunn.de/nachrichten/artikel/weihnachtsgruss",
-      "published": "2026-11-30T09:01:00.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/abholung-der-weihnachtsbaeume-ab-11-januar-2027",
