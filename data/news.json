@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T09:39:32.608Z",
+  "fetchedAt": "2026-12-18T19:46:31.154Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -16,6 +16,14 @@
   },
   "stale": [],
   "news": [
+    {
+      "id": "augsburg:news-19054",
+      "source": "augsburg",
+      "title": "Warnung: Gefälschte E-Mails im Namen der Stadt Augsburg",
+      "summary": "Bei der Stadt Augsburg gehen derzeit Hinweise auf gefälschte E-Mails ein. Sie richten sich gezielt an Auftragnehmer und Geschäftspartner der Stadt. Die Absender wollen auf dem Weg an Informationen kommen, die sie für weitere Betrugsversuche nutzen können.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/warnung-gefaelschte-e-mails-im-namen-der-stadt-augsburg",
+      "published": "2026-12-18T11:34:33.000Z"
+    },
     {
       "id": "augsburg:news-19050",
       "source": "augsburg",
@@ -183,14 +191,6 @@
       "summary": "Wer sich seit Jahrzehnten ehrenamtlich beim Roten Kreuz oder beim THW einbringt, hat sich eine besondere Ehrung verdient. Am Mittwoch, 2. Dezember, überreichte OB Dr. Florian Freund offizielle Würdigungen an langjährig engagierte Mitglieder der Rettungsdienste.",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/ehrung-fuer-langjaehriges-engagement",
       "published": "2026-12-04T08:49:46.000Z"
-    },
-    {
-      "id": "augsburg:news-19016",
-      "source": "augsburg",
-      "title": "Wärme, Wald und Weihnachtsmarkt: Die neue Augsburg direkt ist da",
-      "summary": "Die Winter-Ausgabe von Augsburg direkt steckt voller wärmender Geschichten. Nicht nur, weil der kommunale Wärmeplan ein zentrales Thema ist. Hätten Sie gewusst, dass in Augsburger Wäldern wieder Luchse geboren werden? Oder dass das Eis im Curt-Frenzel-Stadion gehobelt wird?",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/waerme-wald-und-weihnachtsmarkt-die-neue-augsburg-direkt-ist-da",
-      "published": "2026-12-04T08:40:08.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/eisflaechen-ilsesee-und-lautersee",
