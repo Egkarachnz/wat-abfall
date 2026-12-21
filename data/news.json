@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T10:38:51.407Z",
+  "fetchedAt": "2026-12-21T22:39:14.460Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -16,6 +16,14 @@
   },
   "stale": [],
   "news": [
+    {
+      "id": "augsburg:news-19060",
+      "source": "augsburg",
+      "title": "Bornavirus: Weiterer Fall in Augsburg bestätigt",
+      "summary": "In Augsburg ist ein weiterer Fall einer Bornavirus-Infektion bestätigt worden. Die betroffene Person ist an den Folgen der Infektion verstorben. Zuvor hatte es im April einen bestätigten Fall gegeben. Die Stadt Augsburg rät zu Vorsichtsmaßnahmen im Umgang mit dem Überträger, der Feldspitzmaus.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/borna-virus",
+      "published": "2026-12-21T11:12:33.000Z"
+    },
     {
       "id": "augsburg:news-19051",
       "source": "augsburg",
@@ -185,14 +193,6 @@
       "published": "2026-12-08T14:53:00.000Z"
     },
     {
-      "id": "augsburg:news-19022",
-      "source": "augsburg",
-      "title": "Europawochen 2027: Wer will mitgestalten?",
-      "summary": "Für die Europawochen 2027 werden Organisationen gesucht, die am Programm mitwirken wollen. Das können Vereine, Schulen, kulturelle oder zivilgesellschaftliche Institutionen sein. Wichtig ist ein thematischer Bezug zur Europäischen Union.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/europawochen-2027-wer-will-mitgestalten",
-      "published": "2026-12-07T15:19:37.000Z"
-    },
-    {
       "id": "koenigsbrunn:nachrichten/artikel/eisflaechen-ilsesee-und-lautersee",
       "source": "koenigsbrunn",
       "title": "Eisflächen Ilsesee und Lautersee",
@@ -258,17 +258,6 @@
     }
   ],
   "events": [
-    {
-      "id": "koenigsbrunn:veranstaltungen/veranstaltung/adventsbasteln-fuer-alle",
-      "source": "koenigsbrunn",
-      "title": "Adventsbasteln für alle",
-      "start": "2026-11-27T10:00",
-      "end": "2026-12-21T18:00",
-      "place": "Stadtbücherei Königsbrunn: Schwabenstr. 43, 86343 Königsbrunn",
-      "summary": "In der Stadtbücherei wird weihnachtlich gebastelt!",
-      "category": "Freizeit",
-      "url": "https://www.koenigsbrunn.de/veranstaltungen/veranstaltung/adventsbasteln-fuer-alle"
-    },
     {
       "id": "koenigsbrunn:veranstaltungen/veranstaltung/dreikoenigskonzert-2027",
       "source": "koenigsbrunn",
