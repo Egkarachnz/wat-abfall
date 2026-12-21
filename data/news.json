@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T19:46:31.154Z",
+  "fetchedAt": "2026-12-21T10:38:51.407Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -17,12 +17,28 @@
   "stale": [],
   "news": [
     {
-      "id": "augsburg:news-19054",
+      "id": "augsburg:news-19051",
       "source": "augsburg",
-      "title": "Warnung: Gefälschte E-Mails im Namen der Stadt Augsburg",
-      "summary": "Bei der Stadt Augsburg gehen derzeit Hinweise auf gefälschte E-Mails ein. Sie richten sich gezielt an Auftragnehmer und Geschäftspartner der Stadt. Die Absender wollen auf dem Weg an Informationen kommen, die sie für weitere Betrugsversuche nutzen können.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/warnung-gefaelschte-e-mails-im-namen-der-stadt-augsburg",
-      "published": "2026-12-18T11:34:33.000Z"
+      "title": "Öffnungszeiten der Stadtverwaltung zwischen den Feiertagen",
+      "summary": "Aufgrund der Feiertage rund um Weihnachten und Neujahr haben einige Ämter und Dienststellen in den kommenden Wochen veränderte Öffnungszeiten. Bürgerinformation: 21.–23. Dezember: 07:30–16:00 Uhr 24. Dezember: geschlossen 01.–06. Januar: geschlossen 08. Januar: geschlossen 12.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/oeffnungszeiten-der-stadtverwaltung-zwischen-den-feiertagen",
+      "published": "2026-12-21T09:42:11.000Z"
+    },
+    {
+      "id": "augsburg:news-17787",
+      "source": "augsburg",
+      "title": "Müllabfuhr rund um die Feiertage",
+      "summary": "An Feiertagen findet keine Müllabfuhr statt. Die Leerungstermine der Tonnen verschieben sich. Betroffen ist 2026/27 aber nur der 6. Januar. Die Leerung an Heiligabend, 24. Dezember, und Silvester, 31. Dezember, findet statt.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/abfallentsorgung-rund-um-die-feiertage",
+      "published": "2026-12-21T09:26:52.000Z"
+    },
+    {
+      "id": "augsburg:news-19058",
+      "source": "augsburg",
+      "title": "Sport und Bäder: Entgelte werden zum 1. Januar angehoben",
+      "summary": "Mit dem Jahreswechsel steigen die Eintrittspreise in den städtischen Bädern. Ebenso betroffen sind die Belegungsentgelte für städtische Sportanlagen, Sporthallen und die Kanustrecken am Eiskanal. Die Anpassungen stehen nicht im Zusammenhang mit der aktuellen Haushaltssperre der Stadt Augsburg.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/sport-und-baeder-entgelte-werden-zum-1-januar-angehoben",
+      "published": "2026-12-21T07:30:00.000Z"
     },
     {
       "id": "augsburg:news-19050",
@@ -31,14 +47,6 @@
       "summary": "Bis Heiligabend hat der Christkindlesmarkt geöffnet. Am 23. Dezember findet die große Abschlussveranstaltung statt. Erstmals kommt das Christkind höchstpersönlich zu Besuch. Vier Wochen Christkindlesmarkt liegen bereits hinter uns. Jetzt steht das Finale an.",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/christkindlesmarkt-finale-mit-christkind",
       "published": "2026-12-18T08:56:08.000Z"
-    },
-    {
-      "id": "augsburg:news-19053",
-      "source": "augsburg",
-      "title": "Aktion „Füreinander!“: Das sind die Gewinnerinnen",
-      "summary": "Brigitte Beck und Brigitte Wenninger sind die diesjährigen Gewinnerinnen der Anerkennungsaktion „Füreinander!“. Bereits zum sechsten Mal hat das Büro für Bürgerschaftliches Engagement der Stadt Augsburg die Aktion veranstaltet.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/aktionfuereinander-das-sind-die-gewinnerinnen",
-      "published": "2026-12-18T08:27:05.000Z"
     },
     {
       "id": "augsburg:news-19030",
@@ -73,12 +81,20 @@
       "published": "2026-12-18T08:02:00.000Z"
     },
     {
-      "id": "augsburg:news-19051",
+      "id": "augsburg:news-19054",
       "source": "augsburg",
-      "title": "Öffnungszeiten der Stadtverwaltung zwischen den Feiertagen",
-      "summary": "Aufgrund der Feiertage rund um Weihnachten und Neujahr haben einige Ämter und Dienststellen in den kommenden Wochen veränderte Öffnungszeiten. Bürgerinformation: 21.–23. Dezember: 07:30–16:00 Uhr 24. Dezember: geschlossen 01.–06. Januar: geschlossen 08. Januar: geschlossen 12.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/oeffnungszeiten-der-stadtverwaltung-zwischen-den-feiertagen",
-      "published": "2026-12-17T15:38:32.000Z"
+      "title": "Warnung: Gefälschte E-Mails im Namen der Stadt Augsburg",
+      "summary": "Bei der Stadt Augsburg gehen derzeit Hinweise auf gefälschte E-Mails ein. Sie richten sich gezielt an Auftragnehmer und Geschäftspartner der Stadt. Die Absender wollen auf dem Weg an Informationen kommen, die sie für weitere Betrugsversuche nutzen können.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/warnung-gefaelschte-e-mails-im-namen-der-stadt-augsburg",
+      "published": "2026-12-18T05:34:00.000Z"
+    },
+    {
+      "id": "augsburg:news-19053",
+      "source": "augsburg",
+      "title": "Aktion „Füreinander!“: Das sind die Gewinnerinnen",
+      "summary": "Brigitte Beck und Brigitte Wenninger sind die diesjährigen Gewinnerinnen der Anerkennungsaktion „Füreinander!“. Bereits zum sechsten Mal hat das Büro für Bürgerschaftliches Engagement der Stadt Augsburg die Aktion veranstaltet.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/aktionfuereinander-das-sind-die-gewinnerinnen",
+      "published": "2026-12-18T05:27:00.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
@@ -175,22 +191,6 @@
       "summary": "Für die Europawochen 2027 werden Organisationen gesucht, die am Programm mitwirken wollen. Das können Vereine, Schulen, kulturelle oder zivilgesellschaftliche Institutionen sein. Wichtig ist ein thematischer Bezug zur Europäischen Union.",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/europawochen-2027-wer-will-mitgestalten",
       "published": "2026-12-07T15:19:37.000Z"
-    },
-    {
-      "id": "augsburg:news-19008",
-      "source": "augsburg",
-      "title": "Geschenkideen in der Bürgerinfo: Ein Stück Augsburg zum Fest",
-      "summary": "Memory, Gutscheine, Trinkflaschen: In der Bürgerinfo am Rathausplatz gibt es viele Geschenkideen mit Augsburg-Bezug, die unterm Christbaum landen können.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/ein-stueck-augsburg-zum-fest",
-      "published": "2026-12-07T10:47:09.000Z"
-    },
-    {
-      "id": "augsburg:news-19017",
-      "source": "augsburg",
-      "title": "Ehrung für langjähriges Engagement",
-      "summary": "Wer sich seit Jahrzehnten ehrenamtlich beim Roten Kreuz oder beim THW einbringt, hat sich eine besondere Ehrung verdient. Am Mittwoch, 2. Dezember, überreichte OB Dr. Florian Freund offizielle Würdigungen an langjährig engagierte Mitglieder der Rettungsdienste.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/ehrung-fuer-langjaehriges-engagement",
-      "published": "2026-12-04T08:49:46.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/eisflaechen-ilsesee-und-lautersee",
