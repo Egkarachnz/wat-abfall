@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T20:51:58.914Z",
+  "fetchedAt": "2026-12-23T20:43:50.451Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -16,6 +16,14 @@
   },
   "stale": [],
   "news": [
+    {
+      "id": "augsburg:news-19030",
+      "source": "augsburg",
+      "title": "Eislaufen und Baden in den Weihnachtsferien",
+      "summary": "Runter vom Sofa – rauf aufs Eis: Die Eisbahnen in Augsburg haben in den Weihnachtsferien längere Öffnungszeiten. Selbst an den Feiertagen ist Schlittschuhfahren möglich. Auch die Hallenbäder sind geöffnet, an den Feiertagen aber jeweils nur ein Bad.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/mehr-schlittschuhlaufen-in-den-weihnachtsferien",
+      "published": "2026-12-23T10:40:00.000Z"
+    },
     {
       "id": "augsburg:news-19063",
       "source": "augsburg",
@@ -79,14 +87,6 @@
       "summary": "Bis Heiligabend hat der Christkindlesmarkt geöffnet. Am 23. Dezember findet die große Abschlussveranstaltung statt. Erstmals kommt das Christkind höchstpersönlich zu Besuch. Vier Wochen Christkindlesmarkt liegen bereits hinter uns. Jetzt steht das Finale an.",
       "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/christkindlesmarkt-finale-mit-christkind",
       "published": "2026-12-18T08:56:08.000Z"
-    },
-    {
-      "id": "augsburg:news-19030",
-      "source": "augsburg",
-      "title": "Mehr Schlittschuhlaufen in den Weihnachtsferien",
-      "summary": "Runter vom Sofa – rauf aufs Eis: Die Eisbahnen in Augsburg haben in den Weihnachtsferien längere Öffnungszeiten. Selbst an den Feiertagen ist Schlittschuhfahren möglich. In Augsburg muss sich in den Weihnachtsferien niemand auf dem Sofa langweilen.",
-      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/mehr-schlittschuhlaufen-in-den-weihnachtsferien",
-      "published": "2026-12-18T08:23:21.000Z"
     },
     {
       "id": "augsburg:news-19031",
