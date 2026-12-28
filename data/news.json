@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T10:20:12.453Z",
+  "fetchedAt": "2026-12-28T11:35:25.677Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -14,10 +14,7 @@
       "events": "https://www.augsburg.de/veranstaltungen"
     }
   },
-  "stale": [
-    "koenigsbrunn.news",
-    "koenigsbrunn.events"
-  ],
+  "stale": [],
   "news": [
     {
       "id": "augsburg:news-19030",
