@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T11:01:41.204Z",
+  "fetchedAt": "2026-12-29T21:50:47.287Z",
   "sources": {
     "koenigsbrunn": {
       "name": "Stadt Königsbrunn",
@@ -17,12 +17,92 @@
   "stale": [],
   "news": [
     {
+      "id": "augsburg:news-19068",
+      "source": "augsburg",
+      "title": "Feuerwerk: Diese Regeln gelten im Stadtgebiet",
+      "summary": "Zum Jahreswechsel darf in der Augsburger Innenstadt nicht geböllert werden. Auch rund um Schutzobjekte wie Krankenhäuser und Pflegeheime gilt ein Feuerwerksverbot, ebenso für den Wald. Die Stadt Augsburg wünscht einen guten Rutsch.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/feuerwerk-diese-regeln-gelten-im-stadtgebiet",
+      "published": "2026-12-29T10:05:35.000Z"
+    },
+    {
+      "id": "augsburg:news-19030",
+      "source": "augsburg",
+      "title": "Eislaufen und Baden in den Weihnachtsferien",
+      "summary": "Runter vom Sofa – rauf aufs Eis: Die Eisbahnen in Augsburg haben in den Weihnachtsferien längere Öffnungszeiten. Selbst an den Feiertagen ist Schlittschuhfahren möglich. Auch die Hallenbäder sind geöffnet, an den Feiertagen aber jeweils nur ein Bad.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/mehr-schlittschuhlaufen-in-den-weihnachtsferien",
+      "published": "2026-12-23T10:40:00.000Z"
+    },
+    {
+      "id": "augsburg:news-19063",
+      "source": "augsburg",
+      "title": "EUDI-Wallet: Die digitale Brieftasche startet",
+      "summary": "Am 2. Januar 2027 geht die Wallet-App „d-you“ an den Start. Sie ist die deutsche Version der Europäischen Digitalen Identitäts-Wallet (EUDI-Wallet). Bereitgestellt wird sie vom Bund. Sie ist ein weiterer sicheren Weg, die eigene Identität bei digitalen Angeboten nachzuweisen.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/eudi-wallet-die-digitale-brieftasche-startet",
+      "published": "2026-12-22T09:36:19.000Z"
+    },
+    {
+      "id": "augsburg:news-19064",
+      "source": "augsburg",
+      "title": "Neue Tablets für Augsburger Schulen",
+      "summary": "Insgesamt 3.348 neue Tablets konnte die Stadt Augsburg für die öffentlichen Augsburger Schulen beschaffen. Möglich wurde das durch das Förderprogramm „SchulMobE“ des Freistaats Bayern. Am vergangenen Montag, 21. Dezember, wurden die ersten Geräte an der St.-Anna-Grundschule übergeben.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/neue-tablets-fuer-augsburger-schulen",
+      "published": "2026-12-22T09:06:33.000Z"
+    },
+    {
+      "id": "augsburg:news-19060",
+      "source": "augsburg",
+      "title": "Bornavirus: Weiterer Fall in Augsburg bestätigt",
+      "summary": "In Augsburg ist ein weiterer Fall einer Bornavirus-Infektion bestätigt worden. Die betroffene Person ist an den Folgen der Infektion verstorben. Zuvor hatte es im April einen bestätigten Fall gegeben. Die Stadt Augsburg rät zu Vorsichtsmaßnahmen im Umgang mit dem Überträger, der Feldspitzmaus.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/bornavirus-weiterer-fall-in-augsburg-bestaetigt",
+      "published": "2026-12-21T11:12:33.000Z"
+    },
+    {
+      "id": "augsburg:news-19051",
+      "source": "augsburg",
+      "title": "Öffnungszeiten der Stadtverwaltung zwischen den Feiertagen",
+      "summary": "Aufgrund der Feiertage rund um Weihnachten und Neujahr haben einige Ämter und Dienststellen in den kommenden Wochen veränderte Öffnungszeiten. Bürgerinformation: 21.–23. Dezember: 07:30–16:00 Uhr 24. Dezember: geschlossen 31. Dezember: geschlossen 01. Januar: geschlossen 06. Januar: geschlossen 08.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/oeffnungszeiten-der-stadtverwaltung-zwischen-den-feiertagen",
+      "published": "2026-12-21T09:42:11.000Z"
+    },
+    {
+      "id": "augsburg:news-17787",
+      "source": "augsburg",
+      "title": "Müllabfuhr rund um die Feiertage",
+      "summary": "An Feiertagen findet keine Müllabfuhr statt. Die Leerungstermine der Tonnen verschieben sich. Betroffen ist 2026/27 aber nur der 6. Januar. Die Leerung an Heiligabend, 24. Dezember, und Silvester, 31. Dezember, findet statt.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/abfallentsorgung-rund-um-die-feiertage",
+      "published": "2026-12-21T09:26:52.000Z"
+    },
+    {
+      "id": "augsburg:news-19058",
+      "source": "augsburg",
+      "title": "Sport und Bäder: Entgelte werden zum 1. Januar angehoben",
+      "summary": "Mit dem Jahreswechsel steigen die Eintrittspreise in den städtischen Bädern. Ebenso betroffen sind die Belegungsentgelte für städtische Sportanlagen, Sporthallen und die Kanustrecken am Eiskanal. Die Anpassungen stehen nicht im Zusammenhang mit der aktuellen Haushaltssperre der Stadt Augsburg.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/sport-und-baeder-entgelte-werden-zum-1-januar-angehoben",
+      "published": "2026-12-21T07:30:00.000Z"
+    },
+    {
       "id": "koenigsbrunn:nachrichten/artikel/abholung-der-weihnachtsbaeume-ab-11-januar-2027",
       "source": "koenigsbrunn",
       "title": "Abholung der Weihnachtsbäume ab 11. Januar 2027",
       "summary": "Kostenloser Service des städtischen Betriebshofs Ab Montag, 11. Januar 2027, holen die Mitarbeitenden des städtischen Betriebshofs wieder die abgeschmückten Weihnachtsbäume ab. Bitte stellen Sie Ihren Weihnachtsbaum ab dem frühen Montagmorgen, 11.",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/abholung-der-weihnachtsbaeume-ab-11-januar-2027",
       "published": "2026-12-18T09:17:00.000Z"
+    },
+    {
+      "id": "augsburg:news-19050",
+      "source": "augsburg",
+      "title": "Christkindlesmarkt-Finale mit Christkind",
+      "summary": "Bis Heiligabend hat der Christkindlesmarkt geöffnet. Am 23. Dezember findet die große Abschlussveranstaltung statt. Erstmals kommt das Christkind höchstpersönlich zu Besuch. Vier Wochen Christkindlesmarkt liegen bereits hinter uns. Jetzt steht das Finale an.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/christkindlesmarkt-finale-mit-christkind",
+      "published": "2026-12-18T08:56:08.000Z"
+    },
+    {
+      "id": "augsburg:news-19031",
+      "source": "augsburg",
+      "title": "Sportanlage Süd und Ernst-Lehner-Stadion ab 21. Dezember geschlossen",
+      "summary": "Von Montag, 21. Dezember, bis einschließlich Sonntag, 10. Januar, bleiben die Sportanlage Süd und das Ernst-Lehner-Stadion geschlossen. Der beleuchtete Max-Gutmann-Laufpfad ist aber weiterhin offen. Im Zeitraum 21. Dezember bis 10.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/sportanlage-sued-und-ernst-lehner-stadion-ab-21-dezember-geschlossen",
+      "published": "2026-12-18T08:22:57.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/schliesstage-der-stadtverwaltung-und-ihrer-aussenstellen",
@@ -41,12 +121,36 @@
       "published": "2026-12-18T08:02:00.000Z"
     },
     {
+      "id": "augsburg:news-19054",
+      "source": "augsburg",
+      "title": "Warnung: Gefälschte E-Mails im Namen der Stadt Augsburg",
+      "summary": "Bei der Stadt Augsburg gehen derzeit Hinweise auf gefälschte E-Mails ein. Sie richten sich gezielt an Auftragnehmer und Geschäftspartner der Stadt. Die Absender wollen auf dem Weg an Informationen kommen, die sie für weitere Betrugsversuche nutzen können.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/warnung-gefaelschte-e-mails-im-namen-der-stadt-augsburg",
+      "published": "2026-12-18T05:34:00.000Z"
+    },
+    {
+      "id": "augsburg:news-19053",
+      "source": "augsburg",
+      "title": "Aktion „Füreinander!“: Das sind die Gewinnerinnen",
+      "summary": "Brigitte Beck und Brigitte Wenninger sind die diesjährigen Gewinnerinnen der Anerkennungsaktion „Füreinander!“. Bereits zum sechsten Mal hat das Büro für Bürgerschaftliches Engagement der Stadt Augsburg die Aktion veranstaltet.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/aktionfuereinander-das-sind-die-gewinnerinnen",
+      "published": "2026-12-18T05:27:00.000Z"
+    },
+    {
       "id": "koenigsbrunn:leben-erleben/kinder-jugendliche/kinderbetreuung/anmeldung-fuer-einen-kinderbetreuungsplatz",
       "source": "koenigsbrunn",
       "title": "Kinderbetreuungsplatz für 2027/2028: Zentrales Online-Anmeldeverfahren",
       "summary": "Bedarfsmeldung möglich vom 1. Januar (ab ca. 12:00 Uhr) bis zum 21. Februar 2027 (23:59 Uhr)",
       "url": "https://www.koenigsbrunn.de/leben-erleben/kinder-jugendliche/kinderbetreuung/anmeldung-fuer-einen-kinderbetreuungsplatz",
       "published": "2026-12-17T06:54:00.000Z"
+    },
+    {
+      "id": "augsburg:news-19041",
+      "source": "augsburg",
+      "title": "25 Millionen für Wohnungen in Augsburg",
+      "summary": "Die Stadt Augsburg bekommt 25 Millionen Euro für bezahlbare Wohnungen. Das Geld stammt aus der staatlichen Wohnraumförderung des Freistaats Bayern. Fördermittel für neuen Wohnraum und Modernisierungen Mit den bereitgestellten Mitteln können rund 60 neue geförderte Wohneinheiten entstehen.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/25-millionen-fuer-wohnungen-in-augsburg",
+      "published": "2026-12-16T15:05:39.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/wasserzaehlerstand-ablesen-und-melden",
@@ -71,6 +175,22 @@
       "summary": "Die Stadt Königsbrunn und die MVV Regioplan GmbH erfassen in der Heizperiode 2026/27 im Stadtgebiet mit Wärmebildkameras Fassaden und Dächer. Das gemeinsame Thermografieprojekt CLIMAP soll zeigen, wo Gebäude möglicherweise Wärme verlieren.",
       "url": "https://www.koenigsbrunn.de/nachrichten/artikel/waermebildaufnahmen-im-stadtgebiet",
       "published": "2026-12-14T10:57:27.000Z"
+    },
+    {
+      "id": "augsburg:news-19034",
+      "source": "augsburg",
+      "title": "Platz bei St. Michael ist fertig",
+      "summary": "Mehr Grünflächen, Sitzgelegenheiten und ein Wasserspiel: Der Platz bei St. Michael im Zentrum von Pfersee bietet künftig deutlich mehr Aufenthaltsqualität. Bisher war der Platz vor allem von Autoparkplätzen und Containern geprägt.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/platz-bei-st-michael-ist-fertig",
+      "published": "2026-12-11T09:58:30.000Z"
+    },
+    {
+      "id": "augsburg:news-19033",
+      "source": "augsburg",
+      "title": "Heilig-Geist-Kapelle: Orgelempore originalgetreu restauriert",
+      "summary": "Die Heilig-Geist-Kapelle in der Spitalgasse gehört zu den bedeutendsten Renaissance-Bauwerken Augsburgs. Die originalgetreue Restaurierung der historischen Orgelempore ist jetzt abgeschlossen. Möglich wurde das durch eine Kooperation von Stiftungsamt und Wollschläger-Stiftung.",
+      "url": "https://www.augsburg.de/aktuelles-aus-der-stadt/detail/heilig-geist-kapelle-orgelempore-originalgetreu-restauriert",
+      "published": "2026-12-10T10:12:11.000Z"
     },
     {
       "id": "koenigsbrunn:nachrichten/artikel/sportlerehrung-fuer-das-jahr-2026-anmeldefrist",
